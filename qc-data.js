@@ -2559,7 +2559,9 @@ const BATCHES = [
         "tank": "BH11",
         "sourceFile": "gc 2026.xlsx",
         "sourceSheet": "NOV",
-        "Total VDK": 0.0
+        "Diacetyl": 0.3922,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.3922
       },
       {
         "date": "2026-11-24",
@@ -2664,7 +2666,9 @@ const BATCHES = [
         "tank": "BH12",
         "sourceFile": "gc 2026.xlsx",
         "sourceSheet": "NOV",
-        "Total VDK": 0.0
+        "Diacetyl": 0.1462,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.1462
       },
       {
         "date": "2026-11-24",
@@ -3800,6 +3804,8 @@ const BATCHES = [
         "tank": "BH9",
         "sourceFile": "gc 2026.xlsx",
         "sourceSheet": "NOV",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
         "Total VDK": 0.0
       },
       {
@@ -3905,6 +3911,8 @@ const BATCHES = [
         "tank": "BH20",
         "sourceFile": "gc 2026.xlsx",
         "sourceSheet": "NOV",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
         "Total VDK": 0.0
       },
       {
@@ -4755,7 +4763,9 @@ const BATCHES = [
         "tank": "BH27",
         "sourceFile": "gc 2026.xlsx",
         "sourceSheet": "NOV",
-        "Total VDK": 0.0
+        "Diacetyl": 0.0294,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0294
       },
       {
         "date": "2026-11-30",
@@ -4865,7 +4875,9 @@ const BATCHES = [
         "tank": "BH31",
         "sourceFile": "gc 2026.xlsx",
         "sourceSheet": "NOV",
-        "Total VDK": 0.0
+        "Diacetyl": 0.2377,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.2377
       },
       {
         "date": "2026-11-30",
@@ -6798,6 +6810,8 @@ const BATCHES = [
         "SRM": 16.39593908629442,
         "IBU": 11.799999999999999,
         "pH": 4.19,
+        "DO": 43.0,
+        "CO2 Vols": 2.6,
         "Calories": 136.37,
         "ADF": 81.87,
         "RDF": 67.33,
@@ -11276,7 +11290,7 @@ const FERMENTERS = [
         "abvLastReading": "2026-11-30",
         "abvLastValue": 7.39,
         "vdkLastReading": "2026-11-30",
-        "vdkLastValue": 0.0,
+        "vdkLastValue": 0.1483,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -11672,7 +11686,7 @@ const FERMENTERS = [
         "abvLastReading": "2026-11-30",
         "abvLastValue": 8.63,
         "vdkLastReading": "2026-11-30",
-        "vdkLastValue": 0.0,
+        "vdkLastValue": 0.3922,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -11767,7 +11781,7 @@ const FERMENTERS = [
         "abvLastReading": null,
         "abvLastValue": null,
         "vdkLastReading": "2026-11-30",
-        "vdkLastValue": 0.0,
+        "vdkLastValue": 0.1462,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -13116,7 +13130,7 @@ const FERMENTERS = [
         "abvLastReading": "2026-11-30",
         "abvLastValue": 8.14,
         "vdkLastReading": "2026-11-30",
-        "vdkLastValue": 0.0,
+        "vdkLastValue": 0.0294,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -13477,7 +13491,7 @@ const FERMENTERS = [
         "abvLastReading": "2026-11-30",
         "abvLastValue": 8.2,
         "vdkLastReading": "2026-11-30",
-        "vdkLastValue": 0.0,
+        "vdkLastValue": 0.2377,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -15983,7 +15997,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-11-30",
-  "lastSync": "Nov 30, 2026 \u00b7 12:13 PM"
+  "lastSync": "Nov 30, 2026 \u00b7 4:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
