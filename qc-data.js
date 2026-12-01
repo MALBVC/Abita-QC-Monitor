@@ -6135,6 +6135,8 @@ const BATCHES = [
         "SRM": 6.738578680203046,
         "IBU": 21.75,
         "pH": 4.56,
+        "DO": 48.0,
+        "CO2 Vols": 2.61,
         "Calories": 246.52,
         "ADF": 81.81,
         "RDF": 68.34,
@@ -16304,7 +16306,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-01",
-  "lastSync": "Dec 1, 2026 \u00b7 4:13 AM"
+  "lastSync": "Dec 1, 2026 \u00b7 8:13 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
