@@ -12071,6 +12071,34 @@ const BATCHES = [
       {
         "date": "2026-11-30",
         "action": "PACKAGE",
+        "from": "BT29",
+        "to": "",
+        "volume": 119.5,
+        "lossBbl": null,
+        "sameLot": true,
+        "destComponentPrefix": null,
+        "detail": "Amber - 4/6/12 Bottles: 2741/2754 CASE",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 60.5
+      },
+      {
+        "date": "2026-11-30",
+        "action": "PACKAGE",
+        "from": "BT28",
+        "to": "",
+        "volume": 89.0,
+        "lossBbl": null,
+        "sameLot": true,
+        "destComponentPrefix": null,
+        "detail": "Amber - 4/6/12 Bottles: 2741/2754 CASE",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 23.0
+      },
+      {
+        "date": "2026-11-30",
+        "action": "PACKAGE",
         "from": "BT30",
         "to": "",
         "volume": 123.0,
@@ -12094,7 +12122,7 @@ const BATCHES = [
         "detail": "Amber - 1/24/12 Cans: 764/756 CASE",
         "project": "vicinity",
         "completed": true,
-        "remainingBbl": 119.5
+        "remainingBbl": 0.0
       },
       {
         "date": "2026-12-01",
@@ -12107,34 +12135,6 @@ const BATCHES = [
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10545180328",
         "completed": true,
         "remainingBbl": null
-      },
-      {
-        "date": "2026-12-01",
-        "action": "PACKAGE",
-        "from": "BT29",
-        "to": "",
-        "volume": 119.5,
-        "lossBbl": null,
-        "sameLot": true,
-        "destComponentPrefix": null,
-        "detail": "Amber - 4/6/12 Bottles: 2741/2754 CASE",
-        "project": "vicinity",
-        "completed": true,
-        "remainingBbl": 0.0
-      },
-      {
-        "date": "2026-12-01",
-        "action": "PACKAGE",
-        "from": "BT28",
-        "to": "",
-        "volume": 89.0,
-        "lossBbl": null,
-        "sameLot": true,
-        "destComponentPrefix": null,
-        "detail": "Amber - 4/6/12 Bottles: 2741/2754 CASE",
-        "project": "vicinity",
-        "completed": true,
-        "remainingBbl": 23.0
       }
     ],
     "basecampAlerts": [
@@ -17872,7 +17872,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-02",
-  "lastSync": "Dec 2, 2026 \u00b7 12:14 PM"
+  "lastSync": "Dec 2, 2026 \u00b7 4:10 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
