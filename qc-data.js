@@ -6728,10 +6728,21 @@ const BATCHES = [
     "tankRemainingBbl": 45.0,
     "tankBrewedBbl": 163.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-01",
-    "lastSource": "BBT",
-    "numReadings": 32,
+    "lastReading": "2026-12-02",
+    "lastSource": "GC",
+    "numReadings": 33,
     "readings": [
+      {
+        "date": "2026-12-02",
+        "sample": "LHT 5 BT23",
+        "stage": "GC",
+        "tank": "BT23",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
+      },
       {
         "date": "2026-12-01",
         "sample": "LHT 005 BT23",
@@ -6742,6 +6753,8 @@ const BATCHES = [
         "SRM": 2.106598984771574,
         "IBU": 4.3999999999999995,
         "pH": 4.16,
+        "DO": 48.0,
+        "CO2 Vols": 2.61,
         "Calories": 94.35,
         "ADF": 106.22,
         "RDF": 86.3,
@@ -7802,6 +7815,8 @@ const BATCHES = [
         "SRM": 10.786802030456853,
         "IBU": 36.95,
         "pH": 4.74,
+        "DO": 50.0,
+        "CO2 Vols": 2.62,
         "Calories": 206.05,
         "ADF": 81.44,
         "RDF": 67.66,
@@ -12090,7 +12105,7 @@ const BATCHES = [
         "detail": "1,300 CASES",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10545180328",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -16386,7 +16401,7 @@ const FERMENTERS = [
         ],
         "firstEvidence": "2026-11-30",
         "lastEvidence": "2026-12-01",
-        "brewDate": null,
+        "brewDate": "2026-11-30",
         "vicinityResidentAsOf": "2026-11-30",
         "cellarLastReading": "2026-12-01",
         "cellarLastReadingValues": {
@@ -17857,7 +17872,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-02",
-  "lastSync": "Dec 2, 2026 \u00b7 8:12 AM"
+  "lastSync": "Dec 2, 2026 \u00b7 12:14 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
