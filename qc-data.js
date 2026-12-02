@@ -6797,6 +6797,18 @@ const BATCHES = [
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10557132718",
         "completed": true,
         "remainingBbl": null
+      },
+      {
+        "date": "2026-12-01",
+        "action": "XFER",
+        "from": "BT33",
+        "to": "BT26",
+        "volume": 20.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10564697667",
+        "completed": true,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [
@@ -6809,7 +6821,7 @@ const BATCHES = [
         "detail": "2,600 CASES",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10545177861",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -10414,7 +10426,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-01",
     "lastSource": "FIN",
-    "numReadings": 19,
+    "numReadings": 20,
     "readings": [
       {
         "date": "2026-12-01",
@@ -10435,6 +10447,26 @@ const BATCHES = [
         "HAZE": 25.100593239068985,
         "SG": 1.00722,
         "ABV": 4.52
+      },
+      {
+        "date": "2026-12-01",
+        "sample": "AMB 63-65 TK31",
+        "stage": "FIN",
+        "tank": "TK31",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "A",
+        "pH": 4.17,
+        "DO": 53.0,
+        "CO2 Vols": 2.69,
+        "Calories": 135.4,
+        "ADF": 82.25,
+        "RDF": 67.62,
+        "OG": 10.39,
+        "AE": 1.84,
+        "RE": 3.49,
+        "HAZE": 24.0,
+        "SG": 1.00718,
+        "ABV": 4.49
       },
       {
         "date": "2026-11-30",
@@ -10912,19 +10944,7 @@ const BATCHES = [
         "remainingBbl": null
       },
       {
-        "date": "2026-12-01",
-        "action": "PACKAGE",
-        "from": "BT31",
-        "to": "",
-        "volume": null,
-        "detail": "1,300 CASES",
-        "project": "packaging",
-        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10545180328",
-        "completed": false,
-        "remainingBbl": null
-      },
-      {
-        "date": "2026-12-01",
+        "date": "2026-11-30",
         "action": "PACKAGE",
         "from": "BT30",
         "to": "",
@@ -10938,7 +10958,7 @@ const BATCHES = [
         "remainingBbl": 44.0
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-11-30",
         "action": "PACKAGE",
         "from": "BT29",
         "to": "",
@@ -10950,6 +10970,18 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 119.5
+      },
+      {
+        "date": "2026-12-01",
+        "action": "PACKAGE",
+        "from": "BT31",
+        "to": "",
+        "volume": null,
+        "detail": "1,300 CASES",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10545180328",
+        "completed": false,
+        "remainingBbl": null
       },
       {
         "date": "2026-12-01",
@@ -16634,7 +16666,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-01",
-  "lastSync": "Dec 1, 2026 \u00b7 4:11 PM"
+  "lastSync": "Dec 1, 2026 \u00b7 8:22 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
