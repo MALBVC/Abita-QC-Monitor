@@ -2390,10 +2390,21 @@ const BATCHES = [
     "tankRemainingBbl": 150.0,
     "tankBrewedBbl": 150.0,
     "tankConflicts": [],
-    "lastReading": "2026-11-30",
+    "lastReading": "2026-12-02",
     "lastSource": "FERM",
-    "numReadings": 8,
+    "numReadings": 9,
     "readings": [
+      {
+        "date": "2026-12-02",
+        "sample": "JOC 014 BH9",
+        "stage": "FERM",
+        "tank": "BH9",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 5.99,
+        "Turbidity": 6178.820182800293,
+        "AE": 3.35
+      },
       {
         "date": "2026-11-30",
         "sample": "JOC 014 BH9",
@@ -2562,9 +2573,9 @@ const BATCHES = [
     ],
     "aeLatest": null,
     "abvLatest": {
-      "v": 5.91,
+      "v": 5.99,
       "stage": "FERM",
-      "date": "2026-11-30"
+      "date": "2026-12-02"
     }
   },
   {
@@ -2587,10 +2598,21 @@ const BATCHES = [
     "tankRemainingBbl": 148.5,
     "tankBrewedBbl": 148.5,
     "tankConflicts": [],
-    "lastReading": "2026-12-01",
+    "lastReading": "2026-12-02",
     "lastSource": "FERM",
-    "numReadings": 10,
+    "numReadings": 11,
     "readings": [
+      {
+        "date": "2026-12-02",
+        "sample": "DTG 011 BH11",
+        "stage": "FERM",
+        "tank": "BH11",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 8.64,
+        "Turbidity": 5851.5992431640625,
+        "AE": 3.32
+      },
       {
         "date": "2026-12-01",
         "sample": "DTG 011 BH11",
@@ -2753,9 +2775,9 @@ const BATCHES = [
     ],
     "aeLatest": null,
     "abvLatest": {
-      "v": 8.66,
+      "v": 8.64,
       "stage": "FERM",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     }
   },
   {
@@ -2778,10 +2800,21 @@ const BATCHES = [
     "tankRemainingBbl": 152.0,
     "tankBrewedBbl": 152.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-01",
-    "lastSource": "GC",
-    "numReadings": 10,
+    "lastReading": "2026-12-02",
+    "lastSource": "FERM",
+    "numReadings": 11,
     "readings": [
+      {
+        "date": "2026-12-02",
+        "sample": "ALG 009 BH12",
+        "stage": "FERM",
+        "tank": "BH12",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 8.78,
+        "Turbidity": 5973.017807006836,
+        "AE": 3.19
+      },
       {
         "date": "2026-12-01",
         "sample": "ALG 9 BH12",
@@ -2944,7 +2977,11 @@ const BATCHES = [
       }
     ],
     "aeLatest": null,
-    "abvLatest": null
+    "abvLatest": {
+      "v": 8.78,
+      "stage": "FERM",
+      "date": "2026-12-02"
+    }
   },
   {
     "id": "LHT 006",
@@ -6339,6 +6376,42 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 407.0
+      },
+      {
+        "date": "2026-12-02",
+        "action": "FILTER",
+        "from": "BH45",
+        "to": "UV36",
+        "volume": 180.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10568477191",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-02",
+        "action": "FILTER",
+        "from": "BH45",
+        "to": "UV37",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10568479156",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-02",
+        "action": "FILTER",
+        "from": "BH45",
+        "to": "BT24",
+        "volume": 56.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10568493963",
+        "completed": true,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [],
@@ -12071,20 +12144,6 @@ const BATCHES = [
       {
         "date": "2026-11-30",
         "action": "PACKAGE",
-        "from": "BT29",
-        "to": "",
-        "volume": 119.5,
-        "lossBbl": null,
-        "sameLot": true,
-        "destComponentPrefix": null,
-        "detail": "Amber - 4/6/12 Bottles: 2741/2754 CASE",
-        "project": "vicinity",
-        "completed": true,
-        "remainingBbl": 60.5
-      },
-      {
-        "date": "2026-11-30",
-        "action": "PACKAGE",
         "from": "BT28",
         "to": "",
         "volume": 89.0,
@@ -12095,6 +12154,20 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 23.0
+      },
+      {
+        "date": "2026-11-30",
+        "action": "PACKAGE",
+        "from": "BT29",
+        "to": "",
+        "volume": 119.5,
+        "lossBbl": null,
+        "sameLot": true,
+        "destComponentPrefix": null,
+        "detail": "Amber - 4/6/12 Bottles: 2741/2754 CASE",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 60.5
       },
       {
         "date": "2026-11-30",
@@ -13060,8 +13133,8 @@ const FERMENTERS = [
           "gravity": 2.5,
           "ph": 4.39
         },
-        "abvLastReading": "2026-12-01",
-        "abvLastValue": 7.45,
+        "abvLastReading": "2026-12-02",
+        "abvLastValue": 7.47,
         "vdkLastReading": "2026-12-01",
         "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
@@ -13266,8 +13339,8 @@ const FERMENTERS = [
           "gravity": 3.7,
           "ph": 4.1
         },
-        "abvLastReading": "2026-11-30",
-        "abvLastValue": 5.91,
+        "abvLastReading": "2026-12-02",
+        "abvLastValue": 5.99,
         "vdkLastReading": "2026-11-30",
         "vdkLastValue": 0.0,
         "vicinityDepartedAt": "2026-11-30",
@@ -13472,8 +13545,8 @@ const FERMENTERS = [
           "gravity": 3.7,
           "ph": 4.17
         },
-        "abvLastReading": "2026-12-01",
-        "abvLastValue": 8.66,
+        "abvLastReading": "2026-12-02",
+        "abvLastValue": 8.64,
         "vdkLastReading": "2026-12-01",
         "vdkLastValue": 0.0194,
         "vicinityDepartedAt": null,
@@ -13575,8 +13648,8 @@ const FERMENTERS = [
           "gravity": 3.9,
           "ph": 4.25
         },
-        "abvLastReading": null,
-        "abvLastValue": null,
+        "abvLastReading": "2026-12-02",
+        "abvLastValue": 8.78,
         "vdkLastReading": "2026-12-01",
         "vdkLastValue": 0.024,
         "vicinityDepartedAt": null,
@@ -17872,7 +17945,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-02",
-  "lastSync": "Dec 2, 2026 \u00b7 4:10 PM"
+  "lastSync": "Dec 2, 2026 \u00b7 8:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
