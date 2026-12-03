@@ -7404,7 +7404,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10568477191",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -7916,10 +7916,30 @@ const BATCHES = [
     "tankRemainingBbl": 215.0,
     "tankBrewedBbl": 215.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-01",
-    "lastSource": "BBT",
-    "numReadings": 19,
+    "lastReading": "2026-12-03",
+    "lastSource": "FIN",
+    "numReadings": 20,
     "readings": [
+      {
+        "date": "2026-12-03",
+        "sample": "RADG 004 TK UV30",
+        "stage": "FIN",
+        "tank": "UV30",
+        "sourceFile": "finished contract beer 2026.xlsx",
+        "sourceSheet": "RADG",
+        "pH": 4.68,
+        "DO": 29.0,
+        "CO2 Vols": 2.66,
+        "Calories": 205.63,
+        "ADF": 81.61,
+        "RDF": 67.79,
+        "OG": 15.38,
+        "AE": 2.83,
+        "RE": 5.24,
+        "HAZE": 120.39728486537933,
+        "SG": 1.01104,
+        "ABV": 6.82
+      },
       {
         "date": "2026-12-01",
         "sample": "RADG 004 UV30",
@@ -8224,14 +8244,14 @@ const BATCHES = [
       }
     ],
     "aeLatest": {
-      "v": 2.86,
-      "stage": "BBT",
-      "date": "2026-12-01"
+      "v": 2.83,
+      "stage": "FIN",
+      "date": "2026-12-03"
     },
     "abvLatest": {
       "v": 6.82,
-      "stage": "BBT",
-      "date": "2026-12-01"
+      "stage": "FIN",
+      "date": "2026-12-03"
     }
   },
   {
@@ -12199,20 +12219,6 @@ const BATCHES = [
       {
         "date": "2026-11-30",
         "action": "PACKAGE",
-        "from": "BT28",
-        "to": "",
-        "volume": 89.0,
-        "lossBbl": null,
-        "sameLot": true,
-        "destComponentPrefix": null,
-        "detail": "Amber - 4/6/12 Bottles: 2741/2754 CASE",
-        "project": "vicinity",
-        "completed": true,
-        "remainingBbl": 23.0
-      },
-      {
-        "date": "2026-11-30",
-        "action": "PACKAGE",
         "from": "BT29",
         "to": "",
         "volume": 119.5,
@@ -12223,6 +12229,20 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 60.5
+      },
+      {
+        "date": "2026-11-30",
+        "action": "PACKAGE",
+        "from": "BT28",
+        "to": "",
+        "volume": 89.0,
+        "lossBbl": null,
+        "sameLot": true,
+        "destComponentPrefix": null,
+        "detail": "Amber - 4/6/12 Bottles: 2741/2754 CASE",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 23.0
       },
       {
         "date": "2026-11-30",
@@ -18000,7 +18020,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-03",
-  "lastSync": "Dec 3, 2026 \u00b7 4:14 AM"
+  "lastSync": "Dec 3, 2026 \u00b7 8:14 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
