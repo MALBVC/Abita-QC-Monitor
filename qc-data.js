@@ -5570,7 +5570,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": null,
     "lastSource": null,
-    "numReadings": 1,
+    "numReadings": 2,
     "readings": [],
     "fermLog": [],
     "yeastPitches": [
@@ -5584,6 +5584,17 @@ const BATCHES = [
         "yeastSource": "BH55",
         "yeastBrewNum": "AMB70",
         "countType": "Yeast"
+      },
+      {
+        "date": "2026-12-03",
+        "tank": "BH28",
+        "cellCount": 60847090.333333336,
+        "viability": null,
+        "pitchRate": null,
+        "yeastGen": "L-8",
+        "yeastSource": "BH55",
+        "yeastBrewNum": "AMB70",
+        "countType": "FV"
       }
     ],
     "transferLog": [],
@@ -17522,7 +17533,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-04",
-  "lastSync": "Dec 4, 2026 \u00b7 12:14 AM"
+  "lastSync": "Dec 4, 2026 \u00b7 4:14 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
