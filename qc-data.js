@@ -3658,7 +3658,7 @@ const BATCHES = [
         "date": "2026-12-04",
         "action": "CENT",
         "from": "BH15",
-        "to": "BT21",
+        "to": "BT22",
         "volume": 56.0,
         "detail": null,
         "project": "cellar",
@@ -3670,8 +3670,8 @@ const BATCHES = [
         "date": "2026-12-04",
         "action": "CENT",
         "from": "BH15",
-        "to": "BT22",
-        "volume": 56.0,
+        "to": "BT23",
+        "volume": 40.0,
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10574068621",
@@ -4555,7 +4555,7 @@ const BATCHES = [
         "remainingBbl": null
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "action": "XFER",
         "from": "BT25",
         "to": "BT33",
@@ -5111,10 +5111,10 @@ const BATCHES = [
         "stage": "FERM",
         "sample": "SHL 1 BH23",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10565277904",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-04T18:11",
+        "ackNote": "<p dir=\"auto\">Recipe adjustments made for batch 26002</p>",
         "also": [
           {
             "value": 0.6,
@@ -6831,6 +6831,89 @@ const BATCHES = [
       "stage": "FERM",
       "date": "2026-11-24"
     }
+  },
+  {
+    "id": "AMB 071, 072, 073",
+    "product": "AMB",
+    "section": "brewhouse",
+    "brewNums": [
+      71,
+      72,
+      73
+    ],
+    "brewDate": "2025-10-29",
+    "brewDateSource": "basecamp",
+    "brewer": null,
+    "brewVolumeBbl": null,
+    "vicinityStage": null,
+    "age": 401,
+    "stage": "Fermenting",
+    "tank": "BH56",
+    "labTank": "BH56",
+    "tankSource": "lab",
+    "tankRemainingBbl": null,
+    "tankBrewedBbl": null,
+    "tankConflicts": [],
+    "lastReading": null,
+    "lastSource": null,
+    "numReadings": 1,
+    "readings": [],
+    "fermLog": [],
+    "yeastPitches": [
+      {
+        "date": "2026-12-04",
+        "tank": "BH56",
+        "cellCount": 2350000000.0,
+        "viability": 0.87,
+        "pitchRate": 143.29,
+        "yeastGen": "L8",
+        "yeastSource": "BH55/BH7",
+        "yeastBrewNum": "AMB70/ZYD001",
+        "countType": "Yeast"
+      }
+    ],
+    "transferLog": [
+      {
+        "date": "2025-10-29",
+        "action": "BREW",
+        "from": "",
+        "to": "BH54",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/9190474607",
+        "completed": true,
+        "remainingBbl": null
+      },
+      {
+        "date": "2025-11-05",
+        "action": "BREW",
+        "from": "",
+        "to": "BH48",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/9246340726",
+        "completed": true,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-04",
+        "action": "BREW",
+        "from": "",
+        "to": "BH56",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10573147567",
+        "completed": false,
+        "remainingBbl": null
+      }
+    ],
+    "packagingLog": [],
+    "basecampAlerts": [],
+    "aeLatest": null,
+    "abvLatest": null
   },
   {
     "id": "LHT 005",
@@ -8594,6 +8677,18 @@ const BATCHES = [
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10561923869",
         "completed": true,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-04",
+        "action": "XFER",
+        "from": "UV30",
+        "to": "BT21",
+        "volume": 58.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10576204889",
+        "completed": false,
         "remainingBbl": null
       }
     ],
@@ -17224,7 +17319,9 @@ const FERMENTERS = [
   {
     "tank": "BH56",
     "status": "active",
-    "occupantIds": [],
+    "occupantIds": [
+      "AMB 071, 072, 073"
+    ],
     "vicinityOccupants": [],
     "resolvedOccupancy": [
       {
@@ -17533,7 +17630,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-04",
-  "lastSync": "Dec 4, 2026 \u00b7 8:14 AM"
+  "lastSync": "Dec 4, 2026 \u00b7 12:12 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
