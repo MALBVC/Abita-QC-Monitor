@@ -6587,12 +6587,12 @@ const BATCHES = [
       72,
       73
     ],
-    "brewDate": "2025-10-29",
+    "brewDate": "2025-10-30",
     "brewDateSource": "basecamp",
-    "brewer": null,
+    "brewer": "Jamie Killian, Laren Ball",
     "brewVolumeBbl": null,
     "vicinityStage": null,
-    "age": 402,
+    "age": 401,
     "stage": "Fermenting",
     "tank": "BH56",
     "labTank": "BH56",
@@ -16760,7 +16760,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-05",
-  "lastSync": "Dec 5, 2026 \u00b7 12:14 AM"
+  "lastSync": "Dec 5, 2026 \u00b7 4:14 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
