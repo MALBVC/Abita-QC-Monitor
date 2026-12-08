@@ -6612,10 +6612,69 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": null,
-    "lastSource": null,
-    "numReadings": 2,
-    "readings": [],
+    "lastReading": "2026-12-08",
+    "lastSource": "WORT",
+    "numReadings": 5,
+    "readings": [
+      {
+        "date": "2026-12-08",
+        "sample": "AMB 071 BH56",
+        "stage": "WORT",
+        "tank": "BH56",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "A",
+        "Wort pH": 5.13,
+        "SRM": 17.61421319796954,
+        "IBU (W)": 20.3,
+        "Calories": 155.72,
+        "ADF": -0.51,
+        "RDF": -0.44,
+        "OG": 10.62,
+        "AE": 10.67,
+        "RE": 10.67,
+        "SG": 1.04279,
+        "ABV": -0.03
+      },
+      {
+        "date": "2026-12-08",
+        "sample": "AMB 072 BH56",
+        "stage": "WORT",
+        "tank": "BH56",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "A",
+        "Wort pH": 5.16,
+        "SRM": 17.296954314720814,
+        "IBU (W)": 18.45,
+        "Calories": 152.92,
+        "ADF": -0.18,
+        "RDF": -0.16,
+        "OG": 10.44,
+        "AE": 10.46,
+        "RE": 10.46,
+        "HAZE": 465.0775537490845,
+        "SG": 1.04191,
+        "ABV": -0.01
+      },
+      {
+        "date": "2026-12-08",
+        "sample": "AMB 073 BH56",
+        "stage": "WORT",
+        "tank": "BH56",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "A",
+        "Wort pH": 5.15,
+        "SRM": 16.802030456852794,
+        "IBU (W)": 18.2,
+        "Calories": 152.11,
+        "ADF": -0.18,
+        "RDF": -0.16,
+        "OG": 10.39,
+        "AE": 10.41,
+        "RE": 10.41,
+        "SG": 1.04169,
+        "ABV": -0.01
+      }
+    ],
     "fermLog": [],
     "yeastPitches": [
       {
@@ -6699,15 +6758,55 @@ const BATCHES = [
     "age": 400,
     "stage": "Aging",
     "tank": "BH20",
-    "labTank": "BT23",
+    "labTank": "BT22",
     "tankSource": "vicinity",
     "tankRemainingBbl": 161.0,
     "tankBrewedBbl": 161.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-04",
-    "lastSource": "BBT",
-    "numReadings": 17,
+    "lastReading": "2026-12-08",
+    "lastSource": "FIN",
+    "numReadings": 19,
     "readings": [
+      {
+        "date": "2026-12-08",
+        "sample": "BTT 007 BT22",
+        "stage": "FIN",
+        "tank": "BT22",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "New BT",
+        "pH": 4.17,
+        "DO": 39.0,
+        "CO2 Vols": 2.75,
+        "Calories": 144.7,
+        "ADF": 81.83,
+        "RDF": 67.38,
+        "OG": 11.06,
+        "AE": 2.01,
+        "RE": 3.75,
+        "HAZE": 95.13897907733917,
+        "SG": 1.00782,
+        "ABV": 4.78
+      },
+      {
+        "date": "2026-12-08",
+        "sample": "BTT 007 BT23",
+        "stage": "FIN",
+        "tank": "BT23",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "New BT",
+        "pH": 4.25,
+        "DO": 65.0,
+        "CO2 Vols": 2.74,
+        "Calories": 145.58,
+        "ADF": 81.81,
+        "RDF": 67.37,
+        "OG": 11.12,
+        "AE": 2.02,
+        "RE": 3.78,
+        "HAZE": 121.59534502029419,
+        "SG": 1.00787,
+        "ABV": 4.81
+      },
       {
         "date": "2026-12-04",
         "sample": "BTT 007 BT23",
@@ -7007,11 +7106,26 @@ const BATCHES = [
         "detail": "891 CASES",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10577600873",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
     "basecampAlerts": [
+      {
+        "metric": "CO2 Vols",
+        "value": 2.75,
+        "low": 2.6,
+        "high": 2.74,
+        "date": "2026-12-08",
+        "stage": "FIN",
+        "sample": "BTT 007 BT22",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10585413403",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": []
+      },
       {
         "metric": "AE",
         "value": 1.5,
@@ -7036,14 +7150,14 @@ const BATCHES = [
       }
     ],
     "aeLatest": {
-      "v": 2.06,
-      "stage": "BBT",
-      "date": "2026-12-04"
+      "v": 2.01,
+      "stage": "FIN",
+      "date": "2026-12-08"
     },
     "abvLatest": {
-      "v": 4.83,
-      "stage": "BBT",
-      "date": "2026-12-04"
+      "v": 4.78,
+      "stage": "FIN",
+      "date": "2026-12-08"
     }
   },
   {
@@ -16765,7 +16879,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-08",
-  "lastSync": "Dec 8, 2026 \u00b7 12:14 AM"
+  "lastSync": "Dec 8, 2026 \u00b7 4:14 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
