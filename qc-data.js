@@ -5308,18 +5308,18 @@ const BATCHES = [
       61,
       62
     ],
-    "brewDate": "2026-12-04",
-    "brewDateSource": "lab",
+    "brewDate": "2026-12-03",
+    "brewDateSource": "vicinity",
     "brewer": null,
-    "brewVolumeBbl": null,
-    "vicinityStage": null,
-    "age": 5,
+    "brewVolumeBbl": 304.0,
+    "vicinityStage": "Ops-Closed",
+    "age": 6,
     "stage": "Fermenting",
     "tank": "BH28",
     "labTank": "BH28",
-    "tankSource": "lab",
-    "tankRemainingBbl": null,
-    "tankBrewedBbl": null,
+    "tankSource": "vicinity",
+    "tankRemainingBbl": 304.0,
+    "tankBrewedBbl": 304.0,
     "tankConflicts": [],
     "lastReading": "2026-12-08",
     "lastSource": "FERM",
@@ -5412,7 +5412,30 @@ const BATCHES = [
         "countType": "FV"
       }
     ],
-    "transferLog": [],
+    "transferLog": [
+      {
+        "date": "2026-12-03",
+        "action": "BREW",
+        "from": "",
+        "to": "BH28",
+        "volume": 152.0,
+        "detail": "AND 061",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 152.0
+      },
+      {
+        "date": "2026-12-03",
+        "action": "BREW",
+        "from": "",
+        "to": "BH28",
+        "volume": 152.0,
+        "detail": "AND 062",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 304.0
+      }
+    ],
     "packagingLog": [],
     "basecampAlerts": [],
     "aeLatest": null,
@@ -6321,6 +6344,52 @@ const BATCHES = [
     }
   },
   {
+    "id": "GLD 078, 079, 080",
+    "product": "GLD",
+    "section": "brewhouse",
+    "brewNums": [
+      78,
+      79,
+      80
+    ],
+    "brewDate": null,
+    "brewDateSource": null,
+    "brewer": null,
+    "brewVolumeBbl": null,
+    "vicinityStage": null,
+    "age": null,
+    "stage": "Fermenting",
+    "tank": "BH54",
+    "labTank": "BH54",
+    "tankSource": "lab",
+    "tankRemainingBbl": null,
+    "tankBrewedBbl": null,
+    "tankConflicts": [],
+    "lastReading": null,
+    "lastSource": null,
+    "numReadings": 1,
+    "readings": [],
+    "fermLog": [],
+    "yeastPitches": [
+      {
+        "date": "2026-12-09",
+        "tank": "BH54",
+        "cellCount": 2990000000.0,
+        "viability": 0.93,
+        "pitchRate": 98.33,
+        "yeastGen": "L-2",
+        "yeastSource": "BH20",
+        "yeastBrewNum": "SHL002",
+        "countType": "Yeast"
+      }
+    ],
+    "transferLog": [],
+    "packagingLog": [],
+    "basecampAlerts": [],
+    "aeLatest": null,
+    "abvLatest": null
+  },
+  {
     "id": "AMB 068, 069, 070",
     "product": "AMB",
     "section": "brewhouse",
@@ -6663,15 +6732,15 @@ const BATCHES = [
     "brewDate": "2025-10-30",
     "brewDateSource": "basecamp",
     "brewer": "Jamie Killian, Laren Ball",
-    "brewVolumeBbl": null,
-    "vicinityStage": null,
+    "brewVolumeBbl": 598.0,
+    "vicinityStage": "Ops-Closed",
     "age": 405,
     "stage": "Fermenting",
     "tank": "BH56",
     "labTank": "BH56",
-    "tankSource": "lab",
-    "tankRemainingBbl": null,
-    "tankBrewedBbl": null,
+    "tankSource": "vicinity",
+    "tankRemainingBbl": 598.0,
+    "tankBrewedBbl": 598.0,
     "tankConflicts": [],
     "lastReading": "2026-12-08",
     "lastSource": "FERM",
@@ -6819,6 +6888,39 @@ const BATCHES = [
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10573147567",
         "completed": true,
         "remainingBbl": null
+      },
+      {
+        "date": "2026-12-04",
+        "action": "BREW",
+        "from": "",
+        "to": "BH56",
+        "volume": 197.0,
+        "detail": "AMB 071",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 197.0
+      },
+      {
+        "date": "2026-12-04",
+        "action": "BREW",
+        "from": "",
+        "to": "BH56",
+        "volume": 198.5,
+        "detail": "AMB 072",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 395.5
+      },
+      {
+        "date": "2026-12-04",
+        "action": "BREW",
+        "from": "",
+        "to": "BH56",
+        "volume": 202.5,
+        "detail": "AMB 073",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 598.0
       }
     ],
     "packagingLog": [],
@@ -11837,10 +11939,10 @@ const FERMENTERS = [
           61,
           62
         ],
-        "firstEvidence": "2026-12-08",
-        "lastEvidence": "2026-12-08",
-        "brewDate": null,
-        "vicinityResidentAsOf": null,
+        "firstEvidence": "2026-12-03",
+        "lastEvidence": "2026-12-03",
+        "brewDate": "2026-12-03",
+        "vicinityResidentAsOf": "2026-12-03",
         "cellarLastReading": null,
         "cellarLastReadingValues": null,
         "cellarPrevReading": null,
@@ -11852,7 +11954,7 @@ const FERMENTERS = [
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
-        "batchAgeDays": 1
+        "batchAgeDays": 6
       },
       {
         "tank": "BH28",
@@ -14125,7 +14227,9 @@ const FERMENTERS = [
   {
     "tank": "BH54",
     "status": "active",
-    "occupantIds": [],
+    "occupantIds": [
+      "GLD 078, 079, 080"
+    ],
     "vicinityOccupants": [],
     "resolvedOccupancy": [
       {
@@ -14359,10 +14463,10 @@ const FERMENTERS = [
           72,
           73
         ],
-        "firstEvidence": "2026-12-08",
-        "lastEvidence": "2026-12-08",
-        "brewDate": null,
-        "vicinityResidentAsOf": null,
+        "firstEvidence": "2026-12-04",
+        "lastEvidence": "2026-12-04",
+        "brewDate": "2026-12-04",
+        "vicinityResidentAsOf": "2026-12-04",
         "cellarLastReading": null,
         "cellarLastReadingValues": null,
         "cellarPrevReading": null,
@@ -14374,7 +14478,7 @@ const FERMENTERS = [
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
-        "batchAgeDays": 1
+        "batchAgeDays": 5
       },
       {
         "tank": "BH56",
@@ -14453,27 +14557,9 @@ const FERMENTERS = [
     "vicinityOccupants": [
       {
         "product": "TBOL",
-        "lot": "TBOL26076",
+        "lot": "TBOL26073-76",
         "label": "Tivoli: Outlaw",
-        "qtyBbl": 199.0
-      },
-      {
-        "product": "TBOL",
-        "lot": "TBOL26073",
-        "label": "Tivoli: Outlaw",
-        "qtyBbl": 200.5
-      },
-      {
-        "product": "TBOL",
-        "lot": "TBOL26074",
-        "label": "Tivoli: Outlaw",
-        "qtyBbl": 198.5
-      },
-      {
-        "product": "TBOL",
-        "lot": "TBOL26075",
-        "label": "Tivoli: Outlaw",
-        "qtyBbl": 199.5
+        "qtyBbl": 797.5
       }
     ],
     "resolvedOccupancy": [
@@ -14707,7 +14793,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-09",
-  "lastSync": "Dec 9, 2026 \u00b7 9:56 AM"
+  "lastSync": "Dec 9, 2026 \u00b7 12:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
