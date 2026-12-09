@@ -2551,6 +2551,30 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 150.0
+      },
+      {
+        "date": "2026-12-09",
+        "action": "CENT",
+        "from": "BH9",
+        "to": "BT26",
+        "volume": 50.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10590381503",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-09",
+        "action": "CENT",
+        "from": "BH9",
+        "to": "BT28",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10590383007",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [],
@@ -6826,10 +6850,32 @@ const BATCHES = [
     "tankRemainingBbl": 161.0,
     "tankBrewedBbl": 161.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-08",
-    "lastSource": "FIN",
-    "numReadings": 19,
+    "lastReading": "2026-12-09",
+    "lastSource": "BBT",
+    "numReadings": 20,
     "readings": [
+      {
+        "date": "2026-12-09",
+        "sample": "BTT 007 BT22",
+        "stage": "BBT",
+        "tank": "BT22",
+        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
+        "sourceSheet": "New BT",
+        "SRM": 4.302030456852792,
+        "IBU": 18.45,
+        "pH": 4.25,
+        "DO": 50.0,
+        "CO2 Vols": 2.63,
+        "Calories": 145.72,
+        "ADF": 81.58,
+        "RDF": 67.19,
+        "OG": 11.13,
+        "AE": 2.05,
+        "RE": 3.8,
+        "HAZE": 82.21521556377411,
+        "SG": 1.00798,
+        "ABV": 4.8
+      },
       {
         "date": "2026-12-08",
         "sample": "BTT 007 BT22",
@@ -7183,6 +7229,18 @@ const BATCHES = [
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10577600873",
         "completed": true,
         "remainingBbl": null
+      },
+      {
+        "date": "2026-12-09",
+        "action": "PACKAGE",
+        "from": "BT22",
+        "to": "",
+        "volume": null,
+        "detail": "716 CASES",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10577645328",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
     "basecampAlerts": [
@@ -7225,14 +7283,14 @@ const BATCHES = [
       }
     ],
     "aeLatest": {
-      "v": 2.01,
-      "stage": "FIN",
-      "date": "2026-12-08"
+      "v": 2.05,
+      "stage": "BBT",
+      "date": "2026-12-09"
     },
     "abvLatest": {
-      "v": 4.78,
-      "stage": "FIN",
-      "date": "2026-12-08"
+      "v": 4.8,
+      "stage": "BBT",
+      "date": "2026-12-09"
     }
   },
   {
@@ -14392,7 +14450,32 @@ const FERMENTERS = [
     "tank": "BH57",
     "status": "active",
     "occupantIds": [],
-    "vicinityOccupants": [],
+    "vicinityOccupants": [
+      {
+        "product": "TBOL",
+        "lot": "TBOL26076",
+        "label": "Tivoli: Outlaw",
+        "qtyBbl": 199.0
+      },
+      {
+        "product": "TBOL",
+        "lot": "TBOL26073",
+        "label": "Tivoli: Outlaw",
+        "qtyBbl": 200.5
+      },
+      {
+        "product": "TBOL",
+        "lot": "TBOL26074",
+        "label": "Tivoli: Outlaw",
+        "qtyBbl": 198.5
+      },
+      {
+        "product": "TBOL",
+        "lot": "TBOL26075",
+        "label": "Tivoli: Outlaw",
+        "qtyBbl": 199.5
+      }
+    ],
     "resolvedOccupancy": [
       {
         "tank": "BH57",
@@ -14403,10 +14486,10 @@ const FERMENTERS = [
           75,
           76
         ],
-        "firstEvidence": "2026-12-04",
-        "lastEvidence": "2026-12-08",
-        "brewDate": null,
-        "vicinityResidentAsOf": null,
+        "firstEvidence": "2026-12-01",
+        "lastEvidence": "2026-12-01",
+        "brewDate": "2026-12-01",
+        "vicinityResidentAsOf": "2026-12-01",
         "cellarLastReading": null,
         "cellarLastReadingValues": null,
         "cellarPrevReading": null,
@@ -14418,7 +14501,7 @@ const FERMENTERS = [
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
-        "batchAgeDays": 5
+        "batchAgeDays": 8
       },
       {
         "tank": "BH57",
@@ -14624,7 +14707,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-09",
-  "lastSync": "Dec 9, 2026 \u00b7 12:10 AM"
+  "lastSync": "Dec 9, 2026 \u00b7 9:56 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
