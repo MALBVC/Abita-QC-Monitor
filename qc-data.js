@@ -7671,15 +7671,55 @@ const BATCHES = [
     "age": 17,
     "stage": "Aging",
     "tank": "BH09",
-    "labTank": "BT28",
+    "labTank": "TK26",
     "tankSource": "vicinity",
     "tankRemainingBbl": 150.0,
     "tankBrewedBbl": 150.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-09",
-    "lastSource": "BBT",
-    "numReadings": 15,
+    "lastReading": "2026-12-10",
+    "lastSource": "FIN",
+    "numReadings": 17,
     "readings": [
+      {
+        "date": "2026-12-10",
+        "sample": "JOC 014 TK26",
+        "stage": "FIN",
+        "tank": "TK26",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "JJ",
+        "pH": 4.5,
+        "DO": 64.0,
+        "CO2 Vols": 2.69,
+        "Calories": 191.11,
+        "ADF": 79.49,
+        "RDF": 65.96,
+        "OG": 14.32,
+        "AE": 2.94,
+        "RE": 5.13,
+        "HAZE": 5432.070693969727,
+        "SG": 1.01147,
+        "ABV": 6.15
+      },
+      {
+        "date": "2026-12-10",
+        "sample": "JOC 014 TK28",
+        "stage": "FIN",
+        "tank": "TK28",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "JJ",
+        "pH": 4.55,
+        "DO": 50.0,
+        "CO2 Vols": 2.71,
+        "Calories": 191.2,
+        "ADF": 79.42,
+        "RDF": 65.9,
+        "OG": 14.33,
+        "AE": 2.95,
+        "RE": 5.14,
+        "HAZE": 5650.879531860352,
+        "SG": 1.01152,
+        "ABV": 6.14
+      },
       {
         "date": "2026-12-09",
         "sample": "JOC 014 BT28",
@@ -7955,7 +7995,7 @@ const BATCHES = [
         "detail": "981 CASES",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10577651823",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -7992,14 +8032,14 @@ const BATCHES = [
       }
     ],
     "aeLatest": {
-      "v": 2.99,
-      "stage": "BBT",
-      "date": "2026-12-09"
+      "v": 2.94,
+      "stage": "FIN",
+      "date": "2026-12-10"
     },
     "abvLatest": {
-      "v": 6.22,
-      "stage": "BBT",
-      "date": "2026-12-09"
+      "v": 6.15,
+      "stage": "FIN",
+      "date": "2026-12-10"
     }
   },
   {
@@ -15428,7 +15468,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-10",
-  "lastSync": "Dec 10, 2026 \u00b7 12:13 AM"
+  "lastSync": "Dec 10, 2026 \u00b7 4:13 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
