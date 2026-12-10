@@ -2119,6 +2119,63 @@ function computeOOS(readings, product) {
 
 const BATCHES = [
   {
+    "id": "STG 018",
+    "product": "STG",
+    "section": "brewhouse",
+    "brewNums": [
+      18
+    ],
+    "brewDate": "2026-12-10",
+    "brewDateSource": "basecamp",
+    "brewer": null,
+    "brewVolumeBbl": null,
+    "vicinityStage": null,
+    "age": 0,
+    "stage": "Fermenting",
+    "tank": "BH3",
+    "labTank": "BH3",
+    "tankSource": "lab",
+    "tankRemainingBbl": null,
+    "tankBrewedBbl": null,
+    "tankConflicts": [],
+    "lastReading": null,
+    "lastSource": null,
+    "numReadings": 1,
+    "readings": [],
+    "fermLog": [],
+    "yeastPitches": [
+      {
+        "date": "2026-12-10",
+        "tank": "BH3",
+        "cellCount": 2500000000.0,
+        "viability": 0.9,
+        "pitchRate": null,
+        "yeastGen": "L2/L8",
+        "yeastSource": "BH20/27",
+        "yeastBrewNum": "SHL2/AND60",
+        "countType": "Yeast"
+      }
+    ],
+    "transferLog": [
+      {
+        "date": "2026-12-10",
+        "action": "BREW",
+        "from": "",
+        "to": "BH03",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10595252779",
+        "completed": false,
+        "remainingBbl": null
+      }
+    ],
+    "packagingLog": [],
+    "basecampAlerts": [],
+    "aeLatest": null,
+    "abvLatest": null
+  },
+  {
     "id": "STG 017",
     "product": "STG",
     "section": "brewhouse",
@@ -5524,6 +5581,51 @@ const BATCHES = [
       "stage": "FERM",
       "date": "2026-12-08"
     }
+  },
+  {
+    "id": "AND 063, 064",
+    "product": "AND",
+    "section": "brewhouse",
+    "brewNums": [
+      63,
+      64
+    ],
+    "brewDate": null,
+    "brewDateSource": null,
+    "brewer": null,
+    "brewVolumeBbl": null,
+    "vicinityStage": null,
+    "age": null,
+    "stage": "Fermenting",
+    "tank": "BH30",
+    "labTank": "BH30",
+    "tankSource": "lab",
+    "tankRemainingBbl": null,
+    "tankBrewedBbl": null,
+    "tankConflicts": [],
+    "lastReading": null,
+    "lastSource": null,
+    "numReadings": 1,
+    "readings": [],
+    "fermLog": [],
+    "yeastPitches": [
+      {
+        "date": "2026-12-10",
+        "tank": "BH30",
+        "cellCount": 2500000000.0,
+        "viability": 0.9,
+        "pitchRate": 111.6,
+        "yeastGen": "L2/L8",
+        "yeastSource": "BH20/27",
+        "yeastBrewNum": "SHL2/AND60",
+        "countType": "Yeast"
+      }
+    ],
+    "transferLog": [],
+    "packagingLog": [],
+    "basecampAlerts": [],
+    "aeLatest": null,
+    "abvLatest": null
   },
   {
     "id": "AND 057, 058",
@@ -12752,7 +12854,9 @@ const FERMENTERS = [
   {
     "tank": "BH30",
     "status": "active",
-    "occupantIds": [],
+    "occupantIds": [
+      "AND 063, 064"
+    ],
     "vicinityOccupants": [],
     "resolvedOccupancy": [
       {
@@ -15468,7 +15572,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-10",
-  "lastSync": "Dec 10, 2026 \u00b7 8:13 AM"
+  "lastSync": "Dec 10, 2026 \u00b7 12:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
