@@ -125,9 +125,9 @@ const SPECS = {
       "stages": [
         "WORT"
       ],
-      "target": 19.2,
-      "low": 19.0,
-      "high": 19.4,
+      "target": 19.0,
+      "low": 18.8,
+      "high": 19.2,
       "unit": "\u00b0P",
       "maxOnly": false
     },
@@ -6574,10 +6574,10 @@ const BATCHES = [
         "stage": "FERM",
         "sample": "GLD 76-77 BH44",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10540224896",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-11T18:48",
+        "ackNote": "<ul dir=\"auto\"><li value=\"1\">Abv adjustment made. Monitoring next batches after DMA corrections</li></ul>",
         "also": [
           {
             "value": 4.55,
@@ -6596,10 +6596,10 @@ const BATCHES = [
         "stage": "FERM",
         "sample": "GLD 76,77 BH44",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10560096936",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-08T17:57",
+        "ackNote": "<p dir=\"auto\">Need to adjust fermenting temperature range on Golden in the Recipe Master Sheet</p>",
         "also": [
           {
             "value": 68.0,
@@ -15712,7 +15712,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-11",
-  "lastSync": "Dec 11, 2026 \u00b7 12:13 PM"
+  "lastSync": "Dec 11, 2026 \u00b7 4:10 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
