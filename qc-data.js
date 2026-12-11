@@ -2138,10 +2138,31 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": null,
-    "lastSource": null,
-    "numReadings": 2,
-    "readings": [],
+    "lastReading": "2026-12-11",
+    "lastSource": "WORT",
+    "numReadings": 3,
+    "readings": [
+      {
+        "date": "2026-12-11",
+        "sample": "STG 018 BH3",
+        "stage": "WORT",
+        "tank": "BH3",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "SG",
+        "Wort pH": 5.17,
+        "SRM": 7.055837563451778,
+        "IBU (W)": 20.05,
+        "Calories": 251.15,
+        "ADF": -0.56,
+        "RDF": -0.49,
+        "OG": 16.65,
+        "AE": 16.75,
+        "RE": 16.73,
+        "HAZE": 4403.946636199951,
+        "SG": 1.0686,
+        "ABV": -0.05
+      }
+    ],
     "fermLog": [],
     "yeastPitches": [
       {
@@ -2182,7 +2203,23 @@ const BATCHES = [
       }
     ],
     "packagingLog": [],
-    "basecampAlerts": [],
+    "basecampAlerts": [
+      {
+        "metric": "OG",
+        "value": 16.65,
+        "low": 16.8,
+        "high": 17.2,
+        "date": "2026-12-11",
+        "stage": "WORT",
+        "sample": "STG 018 BH3",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10599656608",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": []
+      }
+    ],
     "aeLatest": null,
     "abvLatest": null
   },
@@ -2756,10 +2793,10 @@ const BATCHES = [
         "stage": "WORT",
         "sample": "DTG 11 BH11",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10545339856",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-08T18:05",
+        "ackNote": "<p dir=\"auto\">Brew was low in BH, 18.7\u00b0P. will address with operators.</p>",
         "also": []
       }
     ],
@@ -3003,10 +3040,10 @@ const BATCHES = [
         "stage": "WORT",
         "sample": "ALG 009 BH12",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10545339844",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-11T16:49",
+        "ackNote": "<p dir=\"auto\">Target has been adjusted to 19\u00b0P</p>",
         "also": []
       }
     ],
@@ -3989,10 +4026,10 @@ const BATCHES = [
         "stage": "FERM",
         "sample": "SHL 002 BH20",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10558389776",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-08T17:58",
+        "ackNote": "<p dir=\"auto\">Still adjusting recipe. Will adjust this batch with water</p>",
         "also": []
       },
       {
@@ -4004,10 +4041,10 @@ const BATCHES = [
         "stage": "WORT",
         "sample": "SHL 002 BH20",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10548922386",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-11T16:54",
+        "ackNote": "<p dir=\"auto\">High abv, even after raising mash conversion rest. Will make recipe adjustment to reduce OG target to 8.5\u00b0P</p>",
         "also": []
       }
     ],
@@ -5407,10 +5444,10 @@ const BATCHES = [
         "stage": "WORT",
         "sample": "AND 60 BH27",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10558389751",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-11T16:57",
+        "ackNote": "<p dir=\"auto\">VDK analysis also in spec. </p>",
         "also": []
       }
     ],
@@ -6247,10 +6284,10 @@ const BATCHES = [
         "stage": "FERM",
         "sample": "AND 55-56 BH35",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10540224863",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-11T16:40",
+        "ackNote": "<p dir=\"auto\">Blending plan being developed.</p>",
         "also": [
           {
             "value": 8.43,
@@ -6269,10 +6306,10 @@ const BATCHES = [
         "stage": "WORT",
         "sample": "AND 55 BH35",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10509867451",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-11-17T15:14",
+        "ackNote": "<p dir=\"auto\">Brewhouse ran samples at 18.1. Will add water if abv runs too high. Investigating/resolving discepancy between hand-held DMA and Anton Paar alcolyzer</p>",
         "also": [
           {
             "value": 18.31,
@@ -6593,10 +6630,10 @@ const BATCHES = [
         "stage": "WORT",
         "sample": "GLD 76 BH44",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10531497846",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-11-20T16:33",
+        "ackNote": "<p dir=\"auto\">DMA Issues. One brew measured at 9.7 in BH, the other 10.3. Tighten up SOP on using DMA on 11/20. Numbers should be more accurate.</p>",
         "also": [
           {
             "value": 10.26,
@@ -6640,10 +6677,20 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": "2026-12-10",
-    "lastSource": "WORT",
-    "numReadings": 5,
+    "lastReading": "2026-12-11",
+    "lastSource": "FERM",
+    "numReadings": 6,
     "readings": [
+      {
+        "date": "2026-12-11",
+        "sample": "GLD 78-80 BH54",
+        "stage": "FERM",
+        "tank": "BH54",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 3.86,
+        "AE": 2.01
+      },
       {
         "date": "2026-12-10",
         "sample": "GLD 080 BH54",
@@ -6732,7 +6779,11 @@ const BATCHES = [
     "packagingLog": [],
     "basecampAlerts": [],
     "aeLatest": null,
-    "abvLatest": null
+    "abvLatest": {
+      "v": 3.86,
+      "stage": "FERM",
+      "date": "2026-12-11"
+    }
   },
   {
     "id": "AMB 068, 069, 070",
@@ -8224,10 +8275,10 @@ const BATCHES = [
         "stage": "WORT",
         "sample": "JOC 014 BH19",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10545339865",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-11T16:53",
+        "ackNote": "<p dir=\"auto\">All other measurements came in within target specs</p>",
         "also": []
       }
     ],
@@ -10810,8 +10861,8 @@ const FERMENTERS = [
           "gravity": 2.3,
           "ph": 4.8
         },
-        "abvLastReading": "2026-12-08",
-        "abvLastValue": 7.62,
+        "abvLastReading": "2026-12-11",
+        "abvLastValue": 7.4,
         "vdkLastReading": "2026-12-01",
         "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
@@ -15095,6 +15146,31 @@ const FERMENTERS = [
     "resolvedOccupancy": [
       {
         "tank": "BH54",
+        "product": "GLD",
+        "brewNums": [
+          78,
+          79,
+          80
+        ],
+        "firstEvidence": "2026-12-11",
+        "lastEvidence": "2026-12-11",
+        "brewDate": null,
+        "vicinityResidentAsOf": null,
+        "cellarLastReading": null,
+        "cellarLastReadingValues": null,
+        "cellarPrevReading": null,
+        "cellarPrevReadingValues": null,
+        "abvLastReading": "2026-12-11",
+        "abvLastValue": 3.86,
+        "vdkLastReading": null,
+        "vdkLastValue": null,
+        "vicinityDepartedAt": null,
+        "vacated": false,
+        "readingAgeDays": null,
+        "batchAgeDays": 0
+      },
+      {
+        "tank": "BH54",
         "product": "AND",
         "brewNums": [
           35,
@@ -15160,40 +15236,6 @@ const FERMENTERS = [
         "vacated": true,
         "readingAgeDays": 172,
         "batchAgeDays": 197
-      },
-      {
-        "tank": "BH54",
-        "product": "GLD",
-        "brewNums": [
-          25,
-          26,
-          27,
-          28
-        ],
-        "firstEvidence": "2026-04-09",
-        "lastEvidence": "2026-05-14",
-        "brewDate": "2026-04-09",
-        "vicinityResidentAsOf": null,
-        "cellarLastReading": "2026-05-14",
-        "cellarLastReadingValues": {
-          "temp": 34.0,
-          "gravity": 2.2,
-          "ph": 4.0
-        },
-        "cellarPrevReading": "2026-05-07",
-        "cellarPrevReadingValues": {
-          "temp": 34.0,
-          "gravity": 2.6,
-          "ph": 4.05
-        },
-        "abvLastReading": "2026-04-13",
-        "abvLastValue": 4.23,
-        "vdkLastReading": "2026-04-13",
-        "vdkLastValue": 0.0,
-        "vicinityDepartedAt": "2026-05-16",
-        "vacated": true,
-        "readingAgeDays": 211,
-        "batchAgeDays": 246
       }
     ]
   },
@@ -15670,7 +15712,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-11",
-  "lastSync": "Dec 11, 2026 \u00b7 8:13 AM"
+  "lastSync": "Dec 11, 2026 \u00b7 12:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
