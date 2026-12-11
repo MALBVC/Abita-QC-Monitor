@@ -2177,7 +2177,7 @@ const BATCHES = [
         "detail": null,
         "project": "brewhouse",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10595252779",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -2712,6 +2712,34 @@ const BATCHES = [
         "to": "BH11",
         "volume": 148.5,
         "detail": "DGT 011",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 148.5
+      },
+      {
+        "date": "2026-12-01",
+        "action": "TRANSFER",
+        "from": "BH11",
+        "to": "AUTOCREATE",
+        "volume": 148.5,
+        "lossBbl": 0.0,
+        "sameLot": true,
+        "destComponentPrefix": "DHB",
+        "detail": null,
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 148.5
+      },
+      {
+        "date": "2026-12-01",
+        "action": "TRANSFER",
+        "from": "AUTOCREATE",
+        "to": "BH11",
+        "volume": 148.5,
+        "lossBbl": 0.0,
+        "sameLot": true,
+        "destComponentPrefix": "DHB",
+        "detail": null,
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 148.5
@@ -6599,12 +6627,12 @@ const BATCHES = [
       79,
       80
     ],
-    "brewDate": null,
-    "brewDateSource": null,
+    "brewDate": "2026-12-10",
+    "brewDateSource": "lab",
     "brewer": null,
     "brewVolumeBbl": null,
     "vicinityStage": null,
-    "age": null,
+    "age": 0,
     "stage": "Fermenting",
     "tank": "BH54",
     "labTank": "BH54",
@@ -6612,10 +6640,69 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": null,
-    "lastSource": null,
-    "numReadings": 2,
-    "readings": [],
+    "lastReading": "2026-12-10",
+    "lastSource": "WORT",
+    "numReadings": 5,
+    "readings": [
+      {
+        "date": "2026-12-10",
+        "sample": "GLD 080 BH54",
+        "stage": "WORT",
+        "tank": "BH54",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "G",
+        "Wort pH": 5.15,
+        "SRM": 4.314720812182741,
+        "IBU (W)": 17.65,
+        "Calories": 142.39,
+        "ADF": -0.77,
+        "RDF": -0.66,
+        "OG": 9.75,
+        "AE": 9.83,
+        "RE": 9.81,
+        "SG": 1.03927,
+        "ABV": -0.04
+      },
+      {
+        "date": "2026-12-10",
+        "sample": "GLD 079 BH54",
+        "stage": "WORT",
+        "tank": "BH54",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "G",
+        "Wort pH": 5.17,
+        "SRM": 4.35279187817259,
+        "IBU (W)": 18.0,
+        "Calories": 146.15,
+        "ADF": -0.92,
+        "RDF": -0.79,
+        "OG": 9.99,
+        "AE": 10.09,
+        "RE": 10.07,
+        "HAZE": 3516.5034141540527,
+        "SG": 1.04034,
+        "ABV": -0.05
+      },
+      {
+        "date": "2026-12-10",
+        "sample": "GLD 078 BH54",
+        "stage": "WORT",
+        "tank": "BH54",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "G",
+        "Wort pH": 5.22,
+        "SRM": 4.746192893401015,
+        "IBU (W)": 18.75,
+        "Calories": 142.91,
+        "ADF": -0.95,
+        "RDF": -0.81,
+        "OG": 9.78,
+        "AE": 9.88,
+        "RE": 9.86,
+        "SG": 1.03947,
+        "ABV": -0.05
+      }
+    ],
     "fermLog": [],
     "yeastPitches": [
       {
@@ -10696,7 +10783,7 @@ const FERMENTERS = [
       {
         "product": "ZYD",
         "lot": "ZYD26001",
-        "label": "Zydecoast IPA",
+        "label": "Zydecoast",
         "qtyBbl": 152.0
       }
     ],
@@ -10710,7 +10797,7 @@ const FERMENTERS = [
         "firstEvidence": "2026-11-24",
         "lastEvidence": "2026-12-09",
         "brewDate": "2026-11-24",
-        "vicinityResidentAsOf": "2026-11-24",
+        "vicinityResidentAsOf": "2026-12-09",
         "cellarLastReading": "2026-12-09",
         "cellarLastReadingValues": {
           "temp": 67.0,
@@ -11120,7 +11207,7 @@ const FERMENTERS = [
         "firstEvidence": "2026-11-23",
         "lastEvidence": "2026-12-08",
         "brewDate": "2026-11-23",
-        "vicinityResidentAsOf": "2026-11-23",
+        "vicinityResidentAsOf": null,
         "cellarLastReading": "2026-12-08",
         "cellarLastReadingValues": {
           "temp": 69.0,
@@ -11137,7 +11224,7 @@ const FERMENTERS = [
         "abvLastValue": 8.79,
         "vdkLastReading": "2026-12-01",
         "vdkLastValue": 0.0194,
-        "vicinityDepartedAt": null,
+        "vicinityDepartedAt": "2026-12-01",
         "vacated": false,
         "readingAgeDays": 2,
         "batchAgeDays": 17
@@ -15583,7 +15670,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-10",
-  "lastSync": "Dec 10, 2026 \u00b7 4:13 PM"
+  "lastSync": "Dec 10, 2026 \u00b7 8:10 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
