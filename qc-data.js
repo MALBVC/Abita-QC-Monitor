@@ -15712,7 +15712,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-13",
-  "lastSync": "Dec 13, 2026 \u00b7 8:05 PM"
+  "lastSync": "Dec 13, 2026 \u00b7 10:39 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
