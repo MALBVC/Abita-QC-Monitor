@@ -6174,7 +6174,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10604085522",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -7087,6 +7087,90 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 589.0
+      },
+      {
+        "date": "2026-12-15",
+        "action": "FILTER",
+        "from": "BH55",
+        "to": "BT21",
+        "volume": 56.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609019609",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-15",
+        "action": "FILTER",
+        "from": "BH55",
+        "to": "UV36",
+        "volume": 180.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609060036",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-15",
+        "action": "FILTER",
+        "from": "BH55",
+        "to": "BT31",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609103170",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-15",
+        "action": "FILTER",
+        "from": "BH55",
+        "to": "BT26",
+        "volume": 54.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609104373",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-15",
+        "action": "FILTER",
+        "from": "BH55",
+        "to": "BT25",
+        "volume": 100.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609106266",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-15",
+        "action": "FILTER",
+        "from": "BH55",
+        "to": "BT24",
+        "volume": 56.0,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609114568",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-15",
+        "action": "FILTER",
+        "from": "BH55",
+        "to": "BT23",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609244815",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [],
@@ -15382,7 +15466,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-15",
-  "lastSync": "Dec 15, 2026 \u00b7 8:14 AM"
+  "lastSync": "Dec 15, 2026 \u00b7 12:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
