@@ -6568,10 +6568,32 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": "2026-12-11",
-    "lastSource": "FERM",
-    "numReadings": 6,
+    "lastReading": "2026-12-14",
+    "lastSource": "GC",
+    "numReadings": 8,
     "readings": [
+      {
+        "date": "2026-12-14",
+        "sample": "GLD 78,79,80 BH54",
+        "stage": "GC",
+        "tank": "BH54",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
+      },
+      {
+        "date": "2026-12-14",
+        "sample": "GLD 78-80 BH54",
+        "stage": "FERM",
+        "tank": "BH54",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 4.45,
+        "Turbidity": 451.4630341529846,
+        "AE": 1.52
+      },
       {
         "date": "2026-12-11",
         "sample": "GLD 78-80 BH54",
@@ -6671,9 +6693,9 @@ const BATCHES = [
     "basecampAlerts": [],
     "aeLatest": null,
     "abvLatest": {
-      "v": 3.86,
+      "v": 4.45,
       "stage": "FERM",
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     }
   },
   {
@@ -14523,7 +14545,7 @@ const FERMENTERS = [
         "product": "4",
         "lot": "460154",
         "label": "Neutral Malt Base",
-        "qtyBbl": 180.0
+        "qtyBbl": 108.0
       },
       {
         "product": null,
@@ -14738,17 +14760,17 @@ const FERMENTERS = [
           80
         ],
         "firstEvidence": "2026-12-11",
-        "lastEvidence": "2026-12-11",
+        "lastEvidence": "2026-12-14",
         "brewDate": null,
         "vicinityResidentAsOf": null,
         "cellarLastReading": null,
         "cellarLastReadingValues": null,
         "cellarPrevReading": null,
         "cellarPrevReadingValues": null,
-        "abvLastReading": "2026-12-11",
-        "abvLastValue": 3.86,
-        "vdkLastReading": null,
-        "vdkLastValue": null,
+        "abvLastReading": "2026-12-14",
+        "abvLastValue": 4.45,
+        "vdkLastReading": "2026-12-14",
+        "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -15297,7 +15319,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-14",
-  "lastSync": "Dec 14, 2026 \u00b7 4:13 PM"
+  "lastSync": "Dec 14, 2026 \u00b7 8:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
