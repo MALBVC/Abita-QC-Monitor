@@ -6642,15 +6642,55 @@ const BATCHES = [
     "age": 412,
     "stage": "Aging",
     "tank": "BH55",
-    "labTank": "BT21",
+    "labTank": "BT31",
     "tankSource": "vicinity",
     "tankRemainingBbl": 589.0,
     "tankBrewedBbl": 589.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-11",
+    "lastReading": "2026-12-16",
     "lastSource": "BBT",
-    "numReadings": 21,
+    "numReadings": 23,
     "readings": [
+      {
+        "date": "2026-12-16",
+        "sample": "AMB 68-70 BT31",
+        "stage": "BBT",
+        "tank": "BT31",
+        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
+        "sourceSheet": "A",
+        "SRM": 15.723350253807107,
+        "IBU": 13.8,
+        "pH": 4.25,
+        "Calories": 142.62,
+        "ADF": 80.52,
+        "RDF": 66.31,
+        "OG": 10.89,
+        "AE": 2.12,
+        "RE": 3.81,
+        "HAZE": 37.251101553440094,
+        "SG": 1.00826,
+        "ABV": 4.63
+      },
+      {
+        "date": "2026-12-16",
+        "sample": "AMB 68-70 BT26",
+        "stage": "BBT",
+        "tank": "BT26",
+        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
+        "sourceSheet": "A",
+        "SRM": 16.104060913705585,
+        "IBU": 14.249999999999998,
+        "pH": 4.3,
+        "Calories": 142.18,
+        "ADF": 80.58,
+        "RDF": 66.35,
+        "OG": 10.86,
+        "AE": 2.11,
+        "RE": 3.79,
+        "HAZE": 33.360852509737015,
+        "SG": 1.00821,
+        "ABV": 4.62
+      },
       {
         "date": "2026-12-11",
         "sample": "AMB 068-070 BT21",
@@ -7091,14 +7131,14 @@ const BATCHES = [
       }
     ],
     "aeLatest": {
-      "v": 2.11,
+      "v": 2.12,
       "stage": "BBT",
-      "date": "2026-12-11"
+      "date": "2026-12-16"
     },
     "abvLatest": {
-      "v": 4.62,
+      "v": 4.63,
       "stage": "BBT",
-      "date": "2026-12-11"
+      "date": "2026-12-16"
     }
   },
   {
@@ -7124,7 +7164,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-15",
     "lastSource": "BBT",
-    "numReadings": 20,
+    "numReadings": 21,
     "readings": [
       {
         "date": "2026-12-15",
@@ -7150,9 +7190,9 @@ const BATCHES = [
       },
       {
         "date": "2026-12-15",
-        "sample": "AND/STG 55-56/17 TK3",
+        "sample": "AND/STG 55-56/17 TK33",
         "stage": "FIN",
-        "tank": "TK3",
+        "tank": "TK33",
         "sourceFile": "finished abita beer 2026.xlsx",
         "sourceSheet": "AG",
         "pH": 4.51,
@@ -7167,6 +7207,26 @@ const BATCHES = [
         "HAZE": 41.99062943458557,
         "SG": 1.01185,
         "ABV": 8.22
+      },
+      {
+        "date": "2026-12-15",
+        "sample": "AND/STG 55-56/17 TK34",
+        "stage": "FIN",
+        "tank": "TK34",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "AG",
+        "pH": 4.5,
+        "DO": 45.0,
+        "CO2 Vols": 2.63,
+        "Calories": 242.94,
+        "ADF": 82.94,
+        "RDF": 69.2,
+        "OG": 17.98,
+        "AE": 3.07,
+        "RE": 5.92,
+        "HAZE": 43.27291810512543,
+        "SG": 1.01198,
+        "ABV": 8.23
       },
       {
         "date": "2026-11-23",
@@ -7447,7 +7507,7 @@ const BATCHES = [
         "detail": "1188 12-PACKS; 14,256 19.2oz CANS",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10602043642",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -7516,7 +7576,13 @@ const BATCHES = [
             "value": 3.03,
             "date": "2026-12-15",
             "stage": "FIN",
-            "sample": "AND/STG 55-56/17 TK3"
+            "sample": "AND/STG 55-56/17 TK33"
+          },
+          {
+            "value": 3.07,
+            "date": "2026-12-15",
+            "stage": "FIN",
+            "sample": "AND/STG 55-56/17 TK34"
           },
           {
             "value": 3.07,
@@ -7528,7 +7594,13 @@ const BATCHES = [
             "value": 3.03,
             "date": "2026-12-15",
             "stage": "FIN",
-            "sample": "AND/STG 55-56/17 TK3"
+            "sample": "AND/STG 55-56/17 TK33"
+          },
+          {
+            "value": 3.07,
+            "date": "2026-12-15",
+            "stage": "FIN",
+            "sample": "AND/STG 55-56/17 TK34"
           }
         ]
       },
@@ -16051,7 +16123,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-16",
-  "lastSync": "Dec 16, 2026 \u00b7 12:13 AM"
+  "lastSync": "Dec 16, 2026 \u00b7 4:13 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
