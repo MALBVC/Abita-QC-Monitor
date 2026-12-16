@@ -6661,6 +6661,8 @@ const BATCHES = [
         "SRM": 15.723350253807107,
         "IBU": 13.8,
         "pH": 4.25,
+        "DO": 48.0,
+        "CO2 Vols": 2.61,
         "Calories": 142.62,
         "ADF": 80.52,
         "RDF": 66.31,
@@ -7071,7 +7073,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609106266",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -7083,7 +7085,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609114568",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -7097,9 +7099,58 @@ const BATCHES = [
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609244815",
         "completed": false,
         "remainingBbl": null
+      },
+      {
+        "date": "2026-12-16",
+        "action": "XFER",
+        "from": "UV36",
+        "to": "BT33",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10613041566",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
-    "packagingLog": [],
+    "packagingLog": [
+      {
+        "date": "2026-12-16",
+        "action": "PACKAGE",
+        "from": "BT31,BT24",
+        "to": "",
+        "volume": null,
+        "detail": "1620 CASES",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10602049363",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-16",
+        "action": "PACKAGE",
+        "from": "BT24,BT23,BT33",
+        "to": "",
+        "volume": null,
+        "detail": "2241 CASES",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10602049904",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-17",
+        "action": "PACKAGE",
+        "from": "BT33",
+        "to": "",
+        "volume": null,
+        "detail": "1215 CASES",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10602050506",
+        "completed": false,
+        "remainingBbl": null
+      }
+    ],
     "basecampAlerts": [
       {
         "metric": "AE",
@@ -8336,7 +8387,7 @@ const BATCHES = [
         "detail": "2376 CASES",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10602044618",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -16155,7 +16206,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-16",
-  "lastSync": "Dec 16, 2026 \u00b7 8:13 AM"
+  "lastSync": "Dec 16, 2026 \u00b7 12:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
