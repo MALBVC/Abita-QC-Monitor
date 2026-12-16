@@ -6708,7 +6708,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609019609",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -6720,7 +6720,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609060036",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -7114,6 +7114,8 @@ const BATCHES = [
         "SRM": 6.1421319796954315,
         "IBU": 18.7,
         "pH": 4.55,
+        "DO": 61.0,
+        "CO2 Vols": 2.6,
         "Calories": 243.2,
         "ADF": 82.93,
         "RDF": 69.19,
@@ -15984,7 +15986,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-15",
-  "lastSync": "Dec 15, 2026 \u00b7 4:13 PM"
+  "lastSync": "Dec 15, 2026 \u00b7 8:12 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
