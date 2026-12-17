@@ -6131,7 +6131,7 @@ const BATCHES = [
     "tank": "BH44",
     "labTank": "BH44",
     "tankSource": "vicinity",
-    "tankRemainingBbl": 399.5,
+    "tankRemainingBbl": 199.5,
     "tankBrewedBbl": 399.5,
     "tankConflicts": [],
     "lastReading": "2026-11-23",
@@ -6345,6 +6345,34 @@ const BATCHES = [
         "remainingBbl": null
       },
       {
+        "date": "2026-12-04",
+        "action": "TRANSFER",
+        "from": "BH44",
+        "to": "BH19",
+        "volume": 200.0,
+        "lossBbl": 0.0,
+        "sameLot": false,
+        "destComponentPrefix": "FRT",
+        "detail": null,
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 199.5
+      },
+      {
+        "date": "2026-12-07",
+        "action": "TRANSFER",
+        "from": "BH19",
+        "to": "UV30",
+        "volume": 200.0,
+        "lossBbl": 0.0,
+        "sameLot": true,
+        "destComponentPrefix": "BBT",
+        "detail": null,
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 200.0
+      },
+      {
         "date": "2026-12-17",
         "action": "CENT",
         "from": "BH44",
@@ -6357,7 +6385,64 @@ const BATCHES = [
         "remainingBbl": null
       }
     ],
-    "packagingLog": [],
+    "packagingLog": [
+      {
+        "date": "2026-12-10",
+        "action": "PACKAGE",
+        "from": "UV30",
+        "to": "",
+        "volume": 33.0,
+        "lossBbl": null,
+        "sameLot": true,
+        "destComponentPrefix": null,
+        "detail": "BBT - Strawberry: 33/33 BBL",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 167.0
+      },
+      {
+        "date": "2026-12-17",
+        "action": "PACKAGE",
+        "from": "BT22",
+        "to": "",
+        "volume": 33.0,
+        "lossBbl": null,
+        "sameLot": true,
+        "destComponentPrefix": null,
+        "detail": "Strawberry - 1/4 Keg: 72/72 1/4BBL; Strawberry - 1/2 Keg: 24/24 1/2BBL",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": -33.0
+      },
+      {
+        "date": "2026-12-17",
+        "action": "PACKAGE",
+        "from": "UV30",
+        "to": "",
+        "volume": 76.0,
+        "lossBbl": null,
+        "sameLot": true,
+        "destComponentPrefix": null,
+        "detail": "Strawberry - 4/6/12 Cans: 998/945 CASE",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 91.0
+      },
+      {
+        "date": "2026-12-17",
+        "action": "PACKAGE",
+        "from": "UV30",
+        "to": "",
+        "volume": 98.0,
+        "lossBbl": null,
+        "sameLot": true,
+        "destComponentPrefix": null,
+        "detail": "Strawberry - 4/6/12 Bottles: 1316/1324 CASE",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": -7.0
+      }
+    ],
     "basecampAlerts": [
       {
         "metric": "ABV",
@@ -15256,7 +15341,7 @@ const FERMENTERS = [
         "firstEvidence": "2026-11-18",
         "lastEvidence": "2026-12-09",
         "brewDate": "2026-11-18",
-        "vicinityResidentAsOf": "2026-11-18",
+        "vicinityResidentAsOf": null,
         "cellarLastReading": "2026-12-09",
         "cellarLastReadingValues": {
           "temp": 39.0,
@@ -15273,7 +15358,7 @@ const FERMENTERS = [
         "abvLastValue": 4.55,
         "vdkLastReading": "2026-11-23",
         "vdkLastValue": 0.0,
-        "vicinityDepartedAt": null,
+        "vicinityDepartedAt": "2026-12-04",
         "vacated": false,
         "readingAgeDays": 8,
         "batchAgeDays": 29
@@ -16667,7 +16752,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-17",
-  "lastSync": "Dec 17, 2026 \u00b7 12:13 PM"
+  "lastSync": "Dec 17, 2026 \u00b7 4:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
