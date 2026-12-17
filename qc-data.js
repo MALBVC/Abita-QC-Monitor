@@ -3510,6 +3510,18 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 168.5
+      },
+      {
+        "date": "2026-12-17",
+        "action": "CENT",
+        "from": "BH13",
+        "to": "BH33",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10617539318",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [
@@ -5109,6 +5121,18 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 147.5
+      },
+      {
+        "date": "2026-12-17",
+        "action": "CENT",
+        "from": "BH26",
+        "to": "BH33",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10617536497",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [],
@@ -5962,6 +5986,134 @@ const BATCHES = [
     }
   },
   {
+    "id": "AND 065, 066",
+    "product": "AND",
+    "section": "brewhouse",
+    "brewNums": [
+      65,
+      66
+    ],
+    "brewDate": "2025-10-09",
+    "brewDateSource": "basecamp",
+    "brewer": "Jamie Killian",
+    "brewVolumeBbl": null,
+    "vicinityStage": null,
+    "age": 434,
+    "stage": "Fermenting",
+    "tank": "BH32",
+    "labTank": "BH32",
+    "tankSource": "lab",
+    "tankRemainingBbl": null,
+    "tankBrewedBbl": null,
+    "tankConflicts": [],
+    "lastReading": null,
+    "lastSource": null,
+    "numReadings": 1,
+    "readings": [],
+    "fermLog": [],
+    "yeastPitches": [
+      {
+        "date": "2026-12-17",
+        "tank": "BH32",
+        "cellCount": 2800000000.0,
+        "viability": 0.89,
+        "pitchRate": null,
+        "yeastGen": "L3/L9",
+        "yeastSource": "BH56",
+        "yeastBrewNum": "AMB 73",
+        "countType": "Yeast"
+      }
+    ],
+    "transferLog": [
+      {
+        "date": "2025-10-09",
+        "action": "BREW",
+        "from": "",
+        "to": "BH35",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/9145606371",
+        "completed": true,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-17",
+        "action": "BREW",
+        "from": "",
+        "to": "BH32",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10610673541",
+        "completed": false,
+        "remainingBbl": null
+      }
+    ],
+    "packagingLog": [],
+    "basecampAlerts": [],
+    "aeLatest": null,
+    "abvLatest": null
+  },
+  {
+    "id": "GLD 081, 082",
+    "product": "GLD",
+    "section": "brewhouse",
+    "brewNums": [
+      81,
+      82
+    ],
+    "brewDate": "2026-12-17",
+    "brewDateSource": "basecamp",
+    "brewer": null,
+    "brewVolumeBbl": null,
+    "vicinityStage": null,
+    "age": 0,
+    "stage": "Fermenting",
+    "tank": "BH39",
+    "labTank": "BH39",
+    "tankSource": "lab",
+    "tankRemainingBbl": null,
+    "tankBrewedBbl": null,
+    "tankConflicts": [],
+    "lastReading": null,
+    "lastSource": null,
+    "numReadings": 1,
+    "readings": [],
+    "fermLog": [],
+    "yeastPitches": [
+      {
+        "date": "2026-12-17",
+        "tank": "BH39",
+        "cellCount": 2800000000.0,
+        "viability": 0.89,
+        "pitchRate": 73.15,
+        "yeastGen": "L3/L9",
+        "yeastSource": "BH56",
+        "yeastBrewNum": "AMB 73",
+        "countType": "Yeast"
+      }
+    ],
+    "transferLog": [
+      {
+        "date": "2026-12-17",
+        "action": "BREW",
+        "from": "",
+        "to": "BH39",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10610675959",
+        "completed": false,
+        "remainingBbl": null
+      }
+    ],
+    "packagingLog": [],
+    "basecampAlerts": [],
+    "aeLatest": null,
+    "abvLatest": null
+  },
+  {
     "id": "GLD 076, 077",
     "product": "GLD",
     "section": "brewhouse",
@@ -6190,6 +6342,18 @@ const BATCHES = [
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10574134190",
         "completed": true,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-17",
+        "action": "CENT",
+        "from": "BH44",
+        "to": "BH33",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10617512619",
+        "completed": false,
         "remainingBbl": null
       }
     ],
@@ -6707,7 +6871,7 @@ const BATCHES = [
     "age": 413,
     "stage": "Aging",
     "tank": "BH55",
-    "labTank": "BT24",
+    "labTank": "TK24",
     "tankSource": "vicinity",
     "tankRemainingBbl": 589.0,
     "tankBrewedBbl": 589.0,
@@ -6718,29 +6882,29 @@ const BATCHES = [
     "readings": [
       {
         "date": "2026-12-17",
-        "sample": "AMB 68-70 BT24",
+        "sample": "AMB 68-70 TK24",
         "stage": "FIN",
-        "tank": "BT24",
+        "tank": "TK24",
         "sourceFile": "finished abita beer 2026.xlsx",
         "sourceSheet": "A",
         "pH": 4.18,
         "DO": 40.0,
         "CO2 Vols": 2.73,
-        "Calories": 122.89,
-        "ADF": 91.85,
-        "RDF": 75.15,
-        "OG": 9.61,
-        "AE": 0.78,
-        "RE": 2.48,
-        "HAZE": 32.13678762316704,
-        "SG": 1.00304,
-        "ABV": 4.6
+        "Calories": 142.22,
+        "ADF": 80.81,
+        "RDF": 66.53,
+        "OG": 10.86,
+        "AE": 2.09,
+        "RE": 3.78,
+        "HAZE": 26.54457351565361,
+        "SG": 1.00812,
+        "ABV": 4.63
       },
       {
         "date": "2026-12-17",
-        "sample": "AMB 68-70 BT23",
+        "sample": "AMB 68-70 TK23",
         "stage": "FIN",
-        "tank": "BT23",
+        "tank": "TK23",
         "sourceFile": "finished abita beer 2026.xlsx",
         "sourceSheet": "A",
         "pH": 4.2,
@@ -6758,9 +6922,9 @@ const BATCHES = [
       },
       {
         "date": "2026-12-17",
-        "sample": "AMB 68-70 BT33",
+        "sample": "AMB 68-70 TK33",
         "stage": "FIN",
-        "tank": "BT33",
+        "tank": "TK33",
         "sourceFile": "finished abita beer 2026.xlsx",
         "sourceSheet": "A",
         "pH": 4.17,
@@ -7394,7 +7558,7 @@ const BATCHES = [
         "high": 2.2,
         "date": "2026-12-17",
         "stage": "FIN",
-        "sample": "AMB 68-70 BT24",
+        "sample": "AMB 68-70 TK24",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10593034405",
         "acknowledged": false,
         "ackBy": null,
@@ -7405,13 +7569,13 @@ const BATCHES = [
             "value": 0.78,
             "date": "2026-12-17",
             "stage": "FIN",
-            "sample": "AMB 68-70 BT24"
+            "sample": "AMB 68-70 TK24"
           },
           {
             "value": 0.78,
             "date": "2026-12-17",
             "stage": "FIN",
-            "sample": "AMB 68-70 BT24"
+            "sample": "AMB 68-70 TK24"
           },
           {
             "value": 2.3,
@@ -7435,12 +7599,12 @@ const BATCHES = [
       }
     ],
     "aeLatest": {
-      "v": 0.78,
+      "v": 2.09,
       "stage": "FIN",
       "date": "2026-12-17"
     },
     "abvLatest": {
-      "v": 4.6,
+      "v": 4.63,
       "stage": "FIN",
       "date": "2026-12-17"
     }
@@ -8744,10 +8908,10 @@ const BATCHES = [
         "stage": "BBT",
         "sample": "AND/STG 55-56/17 BT33",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10610686106",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-17T17:36",
+        "ackNote": "<p dir=\"auto\">Beer was blended with Strawgator base to increase volume. That caused the low IBU</p>",
         "also": [
           {
             "value": 18.7,
@@ -13994,7 +14158,9 @@ const FERMENTERS = [
   {
     "tank": "BH32",
     "status": "active",
-    "occupantIds": [],
+    "occupantIds": [
+      "AND 065, 066"
+    ],
     "vicinityOccupants": [],
     "resolvedOccupancy": [
       {
@@ -14538,7 +14704,9 @@ const FERMENTERS = [
   {
     "tank": "BH39",
     "status": "active",
-    "occupantIds": [],
+    "occupantIds": [
+      "GLD 081, 082"
+    ],
     "vicinityOccupants": [],
     "resolvedOccupancy": [
       {
@@ -16499,7 +16667,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-17",
-  "lastSync": "Dec 17, 2026 \u00b7 8:13 AM"
+  "lastSync": "Dec 17, 2026 \u00b7 12:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
