@@ -6714,7 +6714,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-17",
     "lastSource": "FIN",
-    "numReadings": 30,
+    "numReadings": 31,
     "readings": [
       {
         "date": "2026-12-17",
@@ -6755,6 +6755,26 @@ const BATCHES = [
         "HAZE": 33.34522005915642,
         "SG": 1.00809,
         "ABV": 4.59
+      },
+      {
+        "date": "2026-12-17",
+        "sample": "AMB 68-70 BT33",
+        "stage": "FIN",
+        "tank": "BT33",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "A",
+        "pH": 4.17,
+        "DO": 46.0,
+        "CO2 Vols": 2.74,
+        "Calories": 142.44,
+        "ADF": 80.79,
+        "RDF": 66.52,
+        "OG": 10.88,
+        "AE": 2.09,
+        "RE": 3.78,
+        "HAZE": 33.193057626485825,
+        "SG": 1.00814,
+        "ABV": 4.64
       },
       {
         "date": "2026-12-16",
@@ -7312,7 +7332,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10609244815",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -7350,7 +7370,7 @@ const BATCHES = [
         "detail": "2241 CASES",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10602049904",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -16479,7 +16499,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-17",
-  "lastSync": "Dec 17, 2026 \u00b7 4:13 AM"
+  "lastSync": "Dec 17, 2026 \u00b7 8:13 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
