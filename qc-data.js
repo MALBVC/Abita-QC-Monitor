@@ -6647,7 +6647,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-16",
     "lastSource": "BBT",
-    "numReadings": 20,
+    "numReadings": 22,
     "readings": [
       {
         "date": "2026-12-16",
@@ -6703,6 +6703,8 @@ const BATCHES = [
         "SRM": 16.230964467005077,
         "IBU": 15.1,
         "pH": 4.3,
+        "DO": 61.0,
+        "CO2 Vols": 2.62,
         "Calories": 142.29,
         "ADF": 80.6,
         "RDF": 66.37,
@@ -6734,6 +6736,48 @@ const BATCHES = [
         "HAZE": 30.2275188267231,
         "SG": 1.00821,
         "ABV": 4.64
+      },
+      {
+        "date": "2026-12-16",
+        "sample": "AMB 68-70 BT23",
+        "stage": "BBT",
+        "tank": "BT23",
+        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
+        "sourceSheet": "A",
+        "SRM": 16.12944162436548,
+        "IBU": 13.450000000000001,
+        "pH": 4.31,
+        "DO": 56.0,
+        "CO2 Vols": 2.6,
+        "Calories": 142.03,
+        "ADF": 80.63,
+        "RDF": 66.39,
+        "OG": 10.85,
+        "AE": 2.1,
+        "RE": 3.79,
+        "HAZE": 35.010039031505585,
+        "SG": 1.00819,
+        "ABV": 4.62
+      },
+      {
+        "date": "2026-12-16",
+        "sample": "AMB 68-70 BT33",
+        "stage": "BBT",
+        "tank": "BT33",
+        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
+        "sourceSheet": "A",
+        "SRM": 15.901015228426393,
+        "IBU": 14.399999999999999,
+        "pH": 4.33,
+        "Calories": 143.31,
+        "ADF": 80.6,
+        "RDF": 66.38,
+        "OG": 10.94,
+        "AE": 2.12,
+        "RE": 3.82,
+        "HAZE": 26.17915830016136,
+        "SG": 1.00827,
+        "ABV": 4.66
       },
       {
         "date": "2026-12-11",
@@ -7056,7 +7100,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10613041566",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -7537,7 +7581,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-16",
     "lastSource": "FIN",
-    "numReadings": 42,
+    "numReadings": 44,
     "readings": [
       {
         "date": "2026-12-16",
@@ -7613,6 +7657,8 @@ const BATCHES = [
         "SRM": 16.230964467005077,
         "IBU": 15.1,
         "pH": 4.3,
+        "DO": 61.0,
+        "CO2 Vols": 2.62,
         "Calories": 142.29,
         "ADF": 80.6,
         "RDF": 66.37,
@@ -7644,6 +7690,48 @@ const BATCHES = [
         "HAZE": 30.2275188267231,
         "SG": 1.00821,
         "ABV": 4.64
+      },
+      {
+        "date": "2026-12-16",
+        "sample": "AMB 68-70 BT23",
+        "stage": "BBT",
+        "tank": "BT23",
+        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
+        "sourceSheet": "A",
+        "SRM": 16.12944162436548,
+        "IBU": 13.450000000000001,
+        "pH": 4.31,
+        "DO": 56.0,
+        "CO2 Vols": 2.6,
+        "Calories": 142.03,
+        "ADF": 80.63,
+        "RDF": 66.39,
+        "OG": 10.85,
+        "AE": 2.1,
+        "RE": 3.79,
+        "HAZE": 35.010039031505585,
+        "SG": 1.00819,
+        "ABV": 4.62
+      },
+      {
+        "date": "2026-12-16",
+        "sample": "AMB 68-70 BT33",
+        "stage": "BBT",
+        "tank": "BT33",
+        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
+        "sourceSheet": "A",
+        "SRM": 15.901015228426393,
+        "IBU": 14.399999999999999,
+        "pH": 4.33,
+        "Calories": 143.31,
+        "ADF": 80.6,
+        "RDF": 66.38,
+        "OG": 10.94,
+        "AE": 2.12,
+        "RE": 3.82,
+        "HAZE": 26.17915830016136,
+        "SG": 1.00827,
+        "ABV": 4.66
       },
       {
         "date": "2026-12-11",
@@ -8327,7 +8415,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10613041566",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -16653,7 +16741,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-16",
-  "lastSync": "Dec 16, 2026 \u00b7 4:13 PM"
+  "lastSync": "Dec 16, 2026 \u00b7 8:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
