@@ -2857,6 +2857,18 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 148.5
+      },
+      {
+        "date": "2026-12-18",
+        "action": "CENT",
+        "from": "BH11",
+        "to": "BT30",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10619427250",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [],
@@ -3104,6 +3116,18 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 152.0
+      },
+      {
+        "date": "2026-12-18",
+        "action": "CENT",
+        "from": "BH12",
+        "to": "BT29",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10619424122",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [],
@@ -3520,6 +3544,18 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10617539318",
+        "completed": true,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-17",
+        "action": "FILTER",
+        "from": "BH13",
+        "to": "BT25",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10619196235",
         "completed": false,
         "remainingBbl": null
       }
@@ -4856,6 +4892,18 @@ const BATCHES = [
         "project": "vicinity",
         "completed": true,
         "remainingBbl": 88.0
+      },
+      {
+        "date": "2026-12-17",
+        "action": "FILTER",
+        "from": "BH23",
+        "to": "BT25",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10619198912",
+        "completed": false,
+        "remainingBbl": null
       }
     ],
     "packagingLog": [
@@ -5131,7 +5179,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10617536497",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -6046,7 +6094,7 @@ const BATCHES = [
         "detail": null,
         "project": "brewhouse",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10610673541",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -6065,7 +6113,7 @@ const BATCHES = [
     ],
     "brewDate": "2026-12-17",
     "brewDateSource": "basecamp",
-    "brewer": null,
+    "brewer": "Jamie Killian",
     "brewVolumeBbl": null,
     "vicinityStage": null,
     "age": 0,
@@ -6104,7 +6152,7 @@ const BATCHES = [
         "detail": null,
         "project": "brewhouse",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10610675959",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -6381,7 +6429,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10617512619",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -16752,7 +16800,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-17",
-  "lastSync": "Dec 17, 2026 \u00b7 4:13 PM"
+  "lastSync": "Dec 17, 2026 \u00b7 8:12 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
