@@ -7075,7 +7075,32 @@ const BATCHES = [
         "remainingBbl": null
       }
     ],
-    "packagingLog": [],
+    "packagingLog": [
+      {
+        "date": "2026-12-20",
+        "action": "PACKAGE",
+        "from": "BT29",
+        "to": "",
+        "volume": null,
+        "detail": "1056 TOTAL CASES",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10619008182",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-20",
+        "action": "PACKAGE",
+        "from": "BT29",
+        "to": "",
+        "volume": null,
+        "detail": "951 12-PACKS",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10619041304",
+        "completed": false,
+        "remainingBbl": null
+      }
+    ],
     "basecampAlerts": [
       {
         "metric": "OG",
@@ -16269,7 +16294,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-19",
-  "lastSync": "Dec 19, 2026 \u00b7 4:13 PM"
+  "lastSync": "Dec 19, 2026 \u00b7 8:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
