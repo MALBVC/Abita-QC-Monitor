@@ -2140,7 +2140,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-20",
     "lastSource": "FERM",
-    "numReadings": 6,
+    "numReadings": 8,
     "readings": [
       {
         "date": "2026-12-20",
@@ -2152,6 +2152,28 @@ const BATCHES = [
         "ABV": 7.88,
         "Turbidity": 339.3100347518921,
         "AE": 3.0
+      },
+      {
+        "date": "2026-12-20",
+        "sample": "STG 18 BH3",
+        "stage": "GC",
+        "tank": "BH3",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.1035,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.1035
+      },
+      {
+        "date": "2026-12-20",
+        "sample": "STG 18 BH3",
+        "stage": "GC",
+        "tank": "BH3",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
       },
       {
         "date": "2026-12-18",
@@ -2282,7 +2304,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-20",
     "lastSource": "FERM",
-    "numReadings": 3,
+    "numReadings": 5,
     "readings": [
       {
         "date": "2026-12-20",
@@ -2294,6 +2316,28 @@ const BATCHES = [
         "ABV": 5.94,
         "Turbidity": 441.5065984725952,
         "AE": 3.38
+      },
+      {
+        "date": "2026-12-20",
+        "sample": "JOC 15 BH9",
+        "stage": "GC",
+        "tank": "BH9",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.2815,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.2815
+      },
+      {
+        "date": "2026-12-20",
+        "sample": "JOC 15 BH9",
+        "stage": "GC",
+        "tank": "BH9",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
       },
       {
         "date": "2026-12-18",
@@ -4941,7 +4985,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-20",
     "lastSource": "FERM",
-    "numReadings": 5,
+    "numReadings": 7,
     "readings": [
       {
         "date": "2026-12-20",
@@ -4953,6 +4997,28 @@ const BATCHES = [
         "ABV": 4.48,
         "Turbidity": 451.0484390258789,
         "AE": 1.65
+      },
+      {
+        "date": "2026-12-20",
+        "sample": "GLD 81,82 BH39",
+        "stage": "GC",
+        "tank": "BH39",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.1234,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.1234
+      },
+      {
+        "date": "2026-12-20",
+        "sample": "GLD 81,82 BH39",
+        "stage": "GC",
+        "tank": "BH39",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
       },
       {
         "date": "2026-12-18",
@@ -5994,371 +6060,6 @@ const BATCHES = [
       "v": 4.36,
       "stage": "FERM",
       "date": "2026-12-08"
-    }
-  },
-  {
-    "id": "DGT 011",
-    "product": "DGT",
-    "section": "brewhouse",
-    "brewNums": [
-      11
-    ],
-    "brewDate": "2026-11-23",
-    "brewDateSource": "basecamp",
-    "brewer": "Jamie Killian",
-    "brewVolumeBbl": 148.5,
-    "vicinityStage": "Ops-Closed",
-    "age": 27,
-    "stage": "Aging",
-    "tank": "BH11",
-    "labTank": "BT30",
-    "tankSource": "vicinity",
-    "tankRemainingBbl": 148.5,
-    "tankBrewedBbl": 148.5,
-    "tankConflicts": [],
-    "lastReading": "2026-12-18",
-    "lastSource": "BBT",
-    "numReadings": 20,
-    "readings": [
-      {
-        "date": "2026-12-18",
-        "sample": "DTG 011 BT30",
-        "stage": "BBT",
-        "tank": "BT30",
-        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
-        "sourceSheet": "DGT",
-        "SRM": 7.474619289340102,
-        "IBU": 18.15,
-        "pH": 4.66,
-        "DO": 61.0,
-        "CO2 Vols": 2.61,
-        "Calories": 263.4,
-        "ADF": 83.73,
-        "RDF": 70.01,
-        "OG": 19.39,
-        "AE": 3.15,
-        "RE": 6.25,
-        "HAZE": 4348.073650360107,
-        "SG": 1.01232,
-        "ABV": 9.04
-      },
-      {
-        "date": "2026-12-08",
-        "sample": "DTG 011 BH11",
-        "stage": "FERM",
-        "tank": "BH11",
-        "sourceFile": "bh samples 2026.xlsx",
-        "sourceSheet": "Delta",
-        "ABV": 8.79,
-        "Turbidity": 4494.79630279541,
-        "AE": 3.14
-      },
-      {
-        "date": "2026-12-04",
-        "sample": "DGT 011 BH11",
-        "stage": "FERM",
-        "tank": "BH11",
-        "sourceFile": "bh samples 2026.xlsx",
-        "sourceSheet": "Delta",
-        "ABV": 8.73,
-        "Turbidity": 5616.952812194824,
-        "AE": 3.23
-      },
-      {
-        "date": "2026-12-02",
-        "sample": "DTG 011 BH11",
-        "stage": "FERM",
-        "tank": "BH11",
-        "sourceFile": "bh samples 2026.xlsx",
-        "sourceSheet": "Abita Brews",
-        "ABV": 8.64,
-        "Turbidity": 5851.5992431640625,
-        "AE": 3.32
-      },
-      {
-        "date": "2026-12-01",
-        "sample": "DTG 011 BH11",
-        "stage": "FERM",
-        "tank": "BH11",
-        "sourceFile": "bh samples 2026.xlsx",
-        "sourceSheet": "Delta",
-        "ABV": 8.66,
-        "Turbidity": 708.0199670791626,
-        "AE": 3.21
-      },
-      {
-        "date": "2026-12-01",
-        "sample": "DTG 11 BH11",
-        "stage": "GC",
-        "tank": "BH11",
-        "sourceFile": "gc 2026.xlsx",
-        "sourceSheet": "DEC",
-        "Diacetyl": 0.0194,
-        "Pentanedione": 0.0,
-        "Total VDK": 0.0194
-      },
-      {
-        "date": "2026-11-30",
-        "sample": "DTG 011 BH11",
-        "stage": "FERM",
-        "tank": "BH11",
-        "sourceFile": "bh samples 2026.xlsx",
-        "sourceSheet": "Delta",
-        "ABV": 8.63,
-        "Turbidity": 678.7406215667725,
-        "AE": 3.22
-      },
-      {
-        "date": "2026-11-30",
-        "sample": "DTG 11 BH11",
-        "stage": "GC",
-        "tank": "BH11",
-        "sourceFile": "gc 2026.xlsx",
-        "sourceSheet": "NOV",
-        "Diacetyl": 0.3922,
-        "Pentanedione": 0.0,
-        "Total VDK": 0.3922
-      },
-      {
-        "date": "2026-11-24",
-        "sample": "DTG 11 BH11",
-        "stage": "WORT",
-        "tank": "BH11",
-        "sourceFile": "wort abita samples 2026.xlsx",
-        "sourceSheet": "DELTA",
-        "Wort pH": 5.2,
-        "SRM": 7.677664974619289,
-        "IBU (W)": 21.2,
-        "Calories": 284.15,
-        "ADF": -0.83,
-        "RDF": -0.74,
-        "OG": 18.67,
-        "AE": 18.82,
-        "RE": 18.79,
-        "SG": 1.07768,
-        "ABV": -0.09
-      }
-    ],
-    "fermLog": [
-      {
-        "date": "2026-11-24",
-        "tank": "BH11",
-        "temp": 71.0,
-        "gravity": 13.8,
-        "ph": 4.37,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-11-25",
-        "tank": "BH11",
-        "temp": 71.0,
-        "gravity": 5.3,
-        "ph": 4.06,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-11-29",
-        "tank": "BH11",
-        "temp": 69.0,
-        "gravity": 3.7,
-        "ph": 4.21,
-        "actions": "shut-in",
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-11-30",
-        "tank": "BH11",
-        "temp": 69.0,
-        "gravity": 3.7,
-        "ph": 4.17,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-12-01",
-        "tank": "BH11",
-        "temp": 69.0,
-        "gravity": 3.2,
-        "ph": 4.22,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-12-02",
-        "tank": "BH11",
-        "temp": 68.0,
-        "gravity": 3.3,
-        "ph": 4.35,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-12-03",
-        "tank": "BH11",
-        "temp": 68.0,
-        "gravity": null,
-        "ph": null,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-12-04",
-        "tank": "BH11",
-        "temp": 68.0,
-        "gravity": 3.2,
-        "ph": 4.43,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-12-06",
-        "tank": "BH11",
-        "temp": 69.0,
-        "gravity": 3.3,
-        "ph": 4.51,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-12-07",
-        "tank": "BH11",
-        "temp": 69.0,
-        "gravity": 3.1,
-        "ph": 4.51,
-        "actions": null,
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      },
-      {
-        "date": "2026-12-08",
-        "tank": "BH11",
-        "temp": 69.0,
-        "gravity": 3.1,
-        "ph": 4.53,
-        "actions": "dropped",
-        "sourceFile": "cellar records 2026.xlsx",
-        "sourceSheet": "DGT"
-      }
-    ],
-    "yeastPitches": [],
-    "transferLog": [
-      {
-        "date": "2026-11-23",
-        "action": "BREW",
-        "from": "",
-        "to": "BH11",
-        "volume": null,
-        "detail": null,
-        "project": "brewhouse",
-        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10539502116",
-        "completed": true,
-        "remainingBbl": null
-      },
-      {
-        "date": "2026-11-23",
-        "action": "BREW",
-        "from": "",
-        "to": "BH11",
-        "volume": 148.5,
-        "detail": "DGT 011",
-        "project": "vicinity",
-        "completed": true,
-        "remainingBbl": 148.5
-      },
-      {
-        "date": "2026-12-01",
-        "action": "TRANSFER",
-        "from": "BH11",
-        "to": "AUTOCREATE",
-        "volume": 148.5,
-        "lossBbl": 0.0,
-        "sameLot": true,
-        "destComponentPrefix": "DHB",
-        "detail": null,
-        "project": "vicinity",
-        "completed": true,
-        "remainingBbl": 148.5
-      },
-      {
-        "date": "2026-12-01",
-        "action": "TRANSFER",
-        "from": "AUTOCREATE",
-        "to": "BH11",
-        "volume": 148.5,
-        "lossBbl": 0.0,
-        "sameLot": true,
-        "destComponentPrefix": "DHB",
-        "detail": null,
-        "project": "vicinity",
-        "completed": true,
-        "remainingBbl": 148.5
-      },
-      {
-        "date": "2026-12-18",
-        "action": "CENT",
-        "from": "BH11",
-        "to": "BT30",
-        "volume": null,
-        "detail": null,
-        "project": "cellar",
-        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10619427250",
-        "completed": true,
-        "remainingBbl": null
-      }
-    ],
-    "packagingLog": [],
-    "basecampAlerts": [
-      {
-        "metric": "IBU",
-        "value": 18.15,
-        "low": 21.25,
-        "high": 28.75,
-        "date": "2026-12-18",
-        "stage": "BBT",
-        "sample": "DTG 011 BT30",
-        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10623131388",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
-        "also": []
-      },
-      {
-        "metric": "OG",
-        "value": 18.67,
-        "low": 18.8,
-        "high": 19.2,
-        "date": "2026-11-24",
-        "stage": "WORT",
-        "sample": "DTG 11 BH11",
-        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10545339856",
-        "acknowledged": true,
-        "ackBy": "Mitch Steele",
-        "ackAt": "2026-12-08T18:05",
-        "ackNote": "<p dir=\"auto\">Brew was low in BH, 18.7\u00b0P. will address with operators.</p>",
-        "also": []
-      }
-    ],
-    "aeLatest": {
-      "v": 3.15,
-      "stage": "BBT",
-      "date": "2026-12-18"
-    },
-    "abvLatest": {
-      "v": 9.04,
-      "stage": "BBT",
-      "date": "2026-12-18"
     }
   },
   {
@@ -7542,7 +7243,7 @@ const BATCHES = [
         "detail": "1056 TOTAL CASES",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10619008182",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -7582,6 +7283,391 @@ const BATCHES = [
     },
     "abvLatest": {
       "v": 9.13,
+      "stage": "FIN",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "DGT 011",
+    "product": "DGT",
+    "section": "brewhouse",
+    "brewNums": [
+      11
+    ],
+    "brewDate": "2026-11-23",
+    "brewDateSource": "basecamp",
+    "brewer": "Jamie Killian",
+    "brewVolumeBbl": 148.5,
+    "vicinityStage": "Ops-Closed",
+    "age": 27,
+    "stage": "Aging",
+    "tank": "BH11",
+    "labTank": "TK30",
+    "tankSource": "vicinity",
+    "tankRemainingBbl": 148.5,
+    "tankBrewedBbl": 148.5,
+    "tankConflicts": [],
+    "lastReading": "2026-12-20",
+    "lastSource": "FIN",
+    "numReadings": 21,
+    "readings": [
+      {
+        "date": "2026-12-20",
+        "sample": "DTG 011 TK30",
+        "stage": "FIN",
+        "tank": "TK30",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "DGT",
+        "pH": 4.6,
+        "DO": 64.0,
+        "CO2 Vols": 2.6,
+        "Calories": 258.56,
+        "ADF": 83.86,
+        "RDF": 70.07,
+        "OG": 19.06,
+        "AE": 3.08,
+        "RE": 6.13,
+        "HAZE": 4553.210357666016,
+        "SG": 1.01202,
+        "ABV": 8.88
+      },
+      {
+        "date": "2026-12-18",
+        "sample": "DTG 011 BT30",
+        "stage": "BBT",
+        "tank": "BT30",
+        "sourceFile": "bbt abita beer - control charts 2026 updated.xlsx",
+        "sourceSheet": "DGT",
+        "SRM": 7.474619289340102,
+        "IBU": 18.15,
+        "pH": 4.66,
+        "DO": 61.0,
+        "CO2 Vols": 2.61,
+        "Calories": 263.4,
+        "ADF": 83.73,
+        "RDF": 70.01,
+        "OG": 19.39,
+        "AE": 3.15,
+        "RE": 6.25,
+        "HAZE": 4348.073650360107,
+        "SG": 1.01232,
+        "ABV": 9.04
+      },
+      {
+        "date": "2026-12-08",
+        "sample": "DTG 011 BH11",
+        "stage": "FERM",
+        "tank": "BH11",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Delta",
+        "ABV": 8.79,
+        "Turbidity": 4494.79630279541,
+        "AE": 3.14
+      },
+      {
+        "date": "2026-12-04",
+        "sample": "DGT 011 BH11",
+        "stage": "FERM",
+        "tank": "BH11",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Delta",
+        "ABV": 8.73,
+        "Turbidity": 5616.952812194824,
+        "AE": 3.23
+      },
+      {
+        "date": "2026-12-02",
+        "sample": "DTG 011 BH11",
+        "stage": "FERM",
+        "tank": "BH11",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 8.64,
+        "Turbidity": 5851.5992431640625,
+        "AE": 3.32
+      },
+      {
+        "date": "2026-12-01",
+        "sample": "DTG 011 BH11",
+        "stage": "FERM",
+        "tank": "BH11",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Delta",
+        "ABV": 8.66,
+        "Turbidity": 708.0199670791626,
+        "AE": 3.21
+      },
+      {
+        "date": "2026-12-01",
+        "sample": "DTG 11 BH11",
+        "stage": "GC",
+        "tank": "BH11",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0194,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0194
+      },
+      {
+        "date": "2026-11-30",
+        "sample": "DTG 011 BH11",
+        "stage": "FERM",
+        "tank": "BH11",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Delta",
+        "ABV": 8.63,
+        "Turbidity": 678.7406215667725,
+        "AE": 3.22
+      },
+      {
+        "date": "2026-11-30",
+        "sample": "DTG 11 BH11",
+        "stage": "GC",
+        "tank": "BH11",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "NOV",
+        "Diacetyl": 0.3922,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.3922
+      },
+      {
+        "date": "2026-11-24",
+        "sample": "DTG 11 BH11",
+        "stage": "WORT",
+        "tank": "BH11",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "DELTA",
+        "Wort pH": 5.2,
+        "SRM": 7.677664974619289,
+        "IBU (W)": 21.2,
+        "Calories": 284.15,
+        "ADF": -0.83,
+        "RDF": -0.74,
+        "OG": 18.67,
+        "AE": 18.82,
+        "RE": 18.79,
+        "SG": 1.07768,
+        "ABV": -0.09
+      }
+    ],
+    "fermLog": [
+      {
+        "date": "2026-11-24",
+        "tank": "BH11",
+        "temp": 71.0,
+        "gravity": 13.8,
+        "ph": 4.37,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-11-25",
+        "tank": "BH11",
+        "temp": 71.0,
+        "gravity": 5.3,
+        "ph": 4.06,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-11-29",
+        "tank": "BH11",
+        "temp": 69.0,
+        "gravity": 3.7,
+        "ph": 4.21,
+        "actions": "shut-in",
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-11-30",
+        "tank": "BH11",
+        "temp": 69.0,
+        "gravity": 3.7,
+        "ph": 4.17,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-12-01",
+        "tank": "BH11",
+        "temp": 69.0,
+        "gravity": 3.2,
+        "ph": 4.22,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-12-02",
+        "tank": "BH11",
+        "temp": 68.0,
+        "gravity": 3.3,
+        "ph": 4.35,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-12-03",
+        "tank": "BH11",
+        "temp": 68.0,
+        "gravity": null,
+        "ph": null,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-12-04",
+        "tank": "BH11",
+        "temp": 68.0,
+        "gravity": 3.2,
+        "ph": 4.43,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-12-06",
+        "tank": "BH11",
+        "temp": 69.0,
+        "gravity": 3.3,
+        "ph": 4.51,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-12-07",
+        "tank": "BH11",
+        "temp": 69.0,
+        "gravity": 3.1,
+        "ph": 4.51,
+        "actions": null,
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      },
+      {
+        "date": "2026-12-08",
+        "tank": "BH11",
+        "temp": 69.0,
+        "gravity": 3.1,
+        "ph": 4.53,
+        "actions": "dropped",
+        "sourceFile": "cellar records 2026.xlsx",
+        "sourceSheet": "DGT"
+      }
+    ],
+    "yeastPitches": [],
+    "transferLog": [
+      {
+        "date": "2026-11-23",
+        "action": "BREW",
+        "from": "",
+        "to": "BH11",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10539502116",
+        "completed": true,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-11-23",
+        "action": "BREW",
+        "from": "",
+        "to": "BH11",
+        "volume": 148.5,
+        "detail": "DGT 011",
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 148.5
+      },
+      {
+        "date": "2026-12-01",
+        "action": "TRANSFER",
+        "from": "BH11",
+        "to": "AUTOCREATE",
+        "volume": 148.5,
+        "lossBbl": 0.0,
+        "sameLot": true,
+        "destComponentPrefix": "DHB",
+        "detail": null,
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 148.5
+      },
+      {
+        "date": "2026-12-01",
+        "action": "TRANSFER",
+        "from": "AUTOCREATE",
+        "to": "BH11",
+        "volume": 148.5,
+        "lossBbl": 0.0,
+        "sameLot": true,
+        "destComponentPrefix": "DHB",
+        "detail": null,
+        "project": "vicinity",
+        "completed": true,
+        "remainingBbl": 148.5
+      },
+      {
+        "date": "2026-12-18",
+        "action": "CENT",
+        "from": "BH11",
+        "to": "BT30",
+        "volume": null,
+        "detail": null,
+        "project": "cellar",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10619427250",
+        "completed": true,
+        "remainingBbl": null
+      }
+    ],
+    "packagingLog": [],
+    "basecampAlerts": [
+      {
+        "metric": "IBU",
+        "value": 18.15,
+        "low": 21.25,
+        "high": 28.75,
+        "date": "2026-12-18",
+        "stage": "BBT",
+        "sample": "DTG 011 BT30",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10623131388",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": []
+      },
+      {
+        "metric": "OG",
+        "value": 18.67,
+        "low": 18.8,
+        "high": 19.2,
+        "date": "2026-11-24",
+        "stage": "WORT",
+        "sample": "DTG 11 BH11",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10545339856",
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-08T18:05",
+        "ackNote": "<p dir=\"auto\">Brew was low in BH, 18.7\u00b0P. will address with operators.</p>",
+        "also": []
+      }
+    ],
+    "aeLatest": {
+      "v": 3.08,
+      "stage": "FIN",
+      "date": "2026-12-20"
+    },
+    "abvLatest": {
+      "v": 8.88,
       "stage": "FIN",
       "date": "2026-12-20"
     }
@@ -11419,8 +11505,8 @@ const FERMENTERS = [
         "cellarPrevReadingValues": null,
         "abvLastReading": "2026-12-20",
         "abvLastValue": 7.88,
-        "vdkLastReading": "2026-12-18",
-        "vdkLastValue": 0.1788,
+        "vdkLastReading": "2026-12-20",
+        "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -11761,8 +11847,8 @@ const FERMENTERS = [
         "cellarPrevReadingValues": null,
         "abvLastReading": "2026-12-20",
         "abvLastValue": 5.94,
-        "vdkLastReading": "2026-12-18",
-        "vdkLastValue": 0.181,
+        "vdkLastReading": "2026-12-20",
+        "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -13234,8 +13320,8 @@ const FERMENTERS = [
         "cellarPrevReadingValues": null,
         "abvLastReading": "2026-12-20",
         "abvLastValue": 5.04,
-        "vdkLastReading": "2026-12-18",
-        "vdkLastValue": 0.22,
+        "vdkLastReading": "2026-12-20",
+        "vdkLastValue": 0.0407,
         "vicinityDepartedAt": null,
         "vacated": true,
         "readingAgeDays": null,
@@ -14445,8 +14531,8 @@ const FERMENTERS = [
         "cellarPrevReadingValues": null,
         "abvLastReading": "2026-12-20",
         "abvLastValue": 4.48,
-        "vdkLastReading": null,
-        "vdkLastValue": null,
+        "vdkLastReading": "2026-12-20",
+        "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -16378,7 +16464,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-20",
-  "lastSync": "Dec 20, 2026 \u00b7 12:13 PM"
+  "lastSync": "Dec 20, 2026 \u00b7 4:13 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
