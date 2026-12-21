@@ -2758,10 +2758,21 @@ const BATCHES = [
     "tankRemainingBbl": 156.0,
     "tankBrewedBbl": 156.0,
     "tankConflicts": [],
-    "lastReading": "2026-11-30",
-    "lastSource": "GC",
-    "numReadings": 8,
+    "lastReading": "2026-12-20",
+    "lastSource": "FERM",
+    "numReadings": 9,
     "readings": [
+      {
+        "date": "2026-12-20",
+        "sample": "SHL 002 BH20",
+        "stage": "FERM",
+        "tank": "BH20",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 4.55,
+        "Turbidity": 629.5139236450195,
+        "AE": 0.48
+      },
       {
         "date": "2026-11-30",
         "sample": "SHL 2 BH20",
@@ -2892,7 +2903,7 @@ const BATCHES = [
         "action": "FILTER",
         "from": "BH20",
         "to": "BT24",
-        "volume": 50.0,
+        "volume": null,
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10623005692",
@@ -2904,7 +2915,7 @@ const BATCHES = [
         "action": "FILTER",
         "from": "BH20",
         "to": "BT28",
-        "volume": 75.0,
+        "volume": null,
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10623006785",
@@ -2914,6 +2925,36 @@ const BATCHES = [
     ],
     "packagingLog": [],
     "basecampAlerts": [
+      {
+        "metric": "ABV",
+        "value": 4.55,
+        "low": 3.9,
+        "high": 4.5,
+        "date": "2026-12-20",
+        "stage": "FERM",
+        "sample": "SHL 002 BH20",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10624844820",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": []
+      },
+      {
+        "metric": "AE",
+        "value": 0.48,
+        "low": 0.7,
+        "high": 1.5,
+        "date": "2026-12-20",
+        "stage": "FERM",
+        "sample": "SHL 002 BH20",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10624844824",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": []
+      },
       {
         "metric": "AE",
         "value": 0.52,
@@ -2947,9 +2988,9 @@ const BATCHES = [
     ],
     "aeLatest": null,
     "abvLatest": {
-      "v": 4.42,
+      "v": 4.55,
       "stage": "FERM",
-      "date": "2026-11-30"
+      "date": "2026-12-20"
     }
   },
   {
@@ -12863,8 +12904,8 @@ const FERMENTERS = [
         "cellarLastReadingValues": null,
         "cellarPrevReading": null,
         "cellarPrevReadingValues": null,
-        "abvLastReading": "2026-11-30",
-        "abvLastValue": 4.42,
+        "abvLastReading": "2026-12-20",
+        "abvLastValue": 4.55,
         "vdkLastReading": "2026-11-30",
         "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
@@ -16464,7 +16505,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-20",
-  "lastSync": "Dec 20, 2026 \u00b7 4:13 PM"
+  "lastSync": "Dec 20, 2026 \u00b7 8:15 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
