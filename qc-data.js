@@ -5638,10 +5638,70 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": null,
-    "lastSource": null,
-    "numReadings": 2,
-    "readings": [],
+    "lastReading": "2026-12-21",
+    "lastSource": "WORT",
+    "numReadings": 5,
+    "readings": [
+      {
+        "date": "2026-12-21",
+        "sample": "AMB 074 BH51",
+        "stage": "WORT",
+        "tank": "BH51",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "A",
+        "Wort pH": 5.06,
+        "SRM": 16.31979695431472,
+        "IBU (W)": 18.7,
+        "Calories": 156.98,
+        "ADF": -0.27,
+        "RDF": -0.24,
+        "OG": 10.71,
+        "AE": 10.73,
+        "RE": 10.73,
+        "HAZE": 2086.1438426971436,
+        "SG": 1.04304,
+        "ABV": -0.02
+      },
+      {
+        "date": "2026-12-21",
+        "sample": "AMB 075 BH51",
+        "stage": "WORT",
+        "tank": "BH51",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "A",
+        "Wort pH": 5.1,
+        "SRM": 16.383248730964468,
+        "IBU (W)": 19.5,
+        "Calories": 157.16,
+        "ADF": -0.3,
+        "RDF": -0.26,
+        "OG": 10.72,
+        "AE": 10.75,
+        "RE": 10.74,
+        "SG": 1.0431,
+        "ABV": -0.02
+      },
+      {
+        "date": "2026-12-21",
+        "sample": "AMB 076 BH51",
+        "stage": "WORT",
+        "tank": "BH51",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "A",
+        "Wort pH": 5.11,
+        "SRM": 16.002538071065988,
+        "IBU (W)": 17.7,
+        "Calories": 157.5,
+        "ADF": -0.06,
+        "RDF": -0.06,
+        "OG": 10.74,
+        "AE": 10.75,
+        "RE": 10.75,
+        "HAZE": 2494.318256378174,
+        "SG": 1.0431,
+        "ABV": 0.0
+      }
+    ],
     "fermLog": [],
     "yeastPitches": [
       {
@@ -5694,7 +5754,36 @@ const BATCHES = [
       }
     ],
     "packagingLog": [],
-    "basecampAlerts": [],
+    "basecampAlerts": [
+      {
+        "metric": "OG",
+        "value": 10.71,
+        "low": 10.3,
+        "high": 10.7,
+        "date": "2026-12-21",
+        "stage": "WORT",
+        "sample": "AMB 074 BH51",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10626300379",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": [
+          {
+            "value": 10.72,
+            "date": "2026-12-21",
+            "stage": "WORT",
+            "sample": "AMB 075 BH51"
+          },
+          {
+            "value": 10.74,
+            "date": "2026-12-21",
+            "stage": "WORT",
+            "sample": "AMB 076 BH51"
+          }
+        ]
+      }
+    ],
     "aeLatest": null,
     "abvLatest": null
   },
@@ -16544,7 +16633,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-21",
-  "lastSync": "Dec 21, 2026 \u00b7 4:13 AM"
+  "lastSync": "Dec 21, 2026 \u00b7 8:13 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
