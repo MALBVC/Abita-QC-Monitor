@@ -7350,7 +7350,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-20",
     "lastSource": "FIN",
-    "numReadings": 21,
+    "numReadings": 22,
     "readings": [
       {
         "date": "2026-12-20",
@@ -7371,6 +7371,25 @@ const BATCHES = [
         "HAZE": 4553.210357666016,
         "SG": 1.01202,
         "ABV": 8.88
+      },
+      {
+        "date": "2026-12-20",
+        "sample": "DTG 011 TK30 19.2s",
+        "stage": "FIN",
+        "tank": "TK30",
+        "sourceFile": "finished abita beer 2026.xlsx",
+        "sourceSheet": "DGT",
+        "pH": 4.6,
+        "DO": 34.0,
+        "CO2 Vols": 2.61,
+        "Calories": 263.09,
+        "ADF": 83.66,
+        "RDF": 69.95,
+        "OG": 19.36,
+        "AE": 3.16,
+        "RE": 6.26,
+        "SG": 1.01236,
+        "ABV": 9.02
       },
       {
         "date": "2026-12-18",
@@ -16505,7 +16524,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-20",
-  "lastSync": "Dec 20, 2026 \u00b7 8:15 PM"
+  "lastSync": "Dec 20, 2026 \u00b7 10:49 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
