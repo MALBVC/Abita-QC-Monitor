@@ -8335,10 +8335,10 @@ const BATCHES = [
         "stage": "BBT",
         "sample": "AND 57-58 BT28",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10628991257",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-22T13:57",
+        "ackNote": "<p dir=\"auto\">Batch was 8.2% at VDK check, Dry hopping was delayed, suspect hop creep occurred. Batch is being adjusted with water.</p>",
         "also": [
           {
             "value": 8.48,
@@ -8369,10 +8369,10 @@ const BATCHES = [
         "stage": "BBT",
         "sample": "AND 57-58 BT28 retest",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10628991281",
-        "acknowledged": false,
-        "ackBy": null,
-        "ackAt": null,
-        "ackNote": null,
+        "acknowledged": true,
+        "ackBy": "Mitch Steele",
+        "ackAt": "2026-12-22T13:58",
+        "ackNote": "<p dir=\"auto\">Beer was blended with Strawgator base to increase volume. IBUs were low as a result.</p>",
         "also": [
           {
             "value": 18.5,
@@ -18041,7 +18041,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-22",
-  "lastSync": "Dec 22, 2026 \u00b7 4:13 AM"
+  "lastSync": "Dec 22, 2026 \u00b7 8:13 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
