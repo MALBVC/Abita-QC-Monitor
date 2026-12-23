@@ -2302,7 +2302,7 @@ const BATCHES = [
     ],
     "brewDate": "2026-12-22",
     "brewDateSource": "basecamp",
-    "brewer": null,
+    "brewer": "Laren Ball",
     "brewVolumeBbl": null,
     "vicinityStage": null,
     "age": 1,
@@ -2352,7 +2352,7 @@ const BATCHES = [
         "detail": null,
         "project": "brewhouse",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10627260529",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -8873,7 +8873,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10630388478",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       },
       {
@@ -17568,7 +17568,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-23",
-  "lastSync": "Dec 23, 2026 \u00b7 12:09 AM"
+  "lastSync": "Dec 23, 2026 \u00b7 4:15 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
