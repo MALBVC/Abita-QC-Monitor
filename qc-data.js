@@ -2138,10 +2138,20 @@ const BATCHES = [
     "tankRemainingBbl": 153.0,
     "tankBrewedBbl": 153.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-20",
+    "lastReading": "2026-12-23",
     "lastSource": "FERM",
-    "numReadings": 10,
+    "numReadings": 12,
     "readings": [
+      {
+        "date": "2026-12-23",
+        "sample": "JOC 015 BH9",
+        "stage": "FERM",
+        "tank": "BH9",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "JJ",
+        "ABV": 6.2,
+        "AE": 3.12
+      },
       {
         "date": "2026-12-20",
         "sample": "JOC 015 BH9",
@@ -2174,6 +2184,17 @@ const BATCHES = [
         "Diacetyl": 0.0,
         "Pentanedione": 0.0,
         "Total VDK": 0.0
+      },
+      {
+        "date": "2026-12-18",
+        "sample": "JOC 015 BH9",
+        "stage": "FERM",
+        "tank": "BH9",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "JJ",
+        "ABV": 5.83,
+        "Turbidity": 512.6497864723206,
+        "AE": 3.48
       },
       {
         "date": "2026-12-18",
@@ -2288,9 +2309,9 @@ const BATCHES = [
     "basecampAlerts": [],
     "aeLatest": null,
     "abvLatest": {
-      "v": 5.94,
+      "v": 6.2,
       "stage": "FERM",
-      "date": "2026-12-20"
+      "date": "2026-12-23"
     }
   },
   {
@@ -2313,10 +2334,31 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": null,
-    "lastSource": null,
-    "numReadings": 2,
-    "readings": [],
+    "lastReading": "2026-12-23",
+    "lastSource": "WORT",
+    "numReadings": 3,
+    "readings": [
+      {
+        "date": "2026-12-23",
+        "sample": "BGAL 011 BH16",
+        "stage": "WORT",
+        "tank": "BH16",
+        "sourceFile": "wort contract samples 2026.xlsx",
+        "sourceSheet": "BGAL",
+        "Wort pH": 5.26,
+        "SRM": 20.418781725888326,
+        "IBU (W)": 26.55,
+        "Calories": 126.46,
+        "ADF": -0.08,
+        "RDF": -0.08,
+        "OG": 8.72,
+        "AE": 8.72,
+        "RE": 8.72,
+        "HAZE": 1562.0533561706543,
+        "SG": 1.03472,
+        "ABV": 0.0
+      }
+    ],
     "fermLog": [],
     "yeastPitches": [
       {
@@ -2602,10 +2644,51 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": null,
-    "lastSource": null,
-    "numReadings": 2,
-    "readings": [],
+    "lastReading": "2026-12-23",
+    "lastSource": "WORT",
+    "numReadings": 4,
+    "readings": [
+      {
+        "date": "2026-12-23",
+        "sample": "BGLL 016 BH19",
+        "stage": "WORT",
+        "tank": "BH19",
+        "sourceFile": "wort contract samples 2026.xlsx",
+        "sourceSheet": "BGLL",
+        "Wort pH": 5.47,
+        "SRM": 3.4771573604060917,
+        "IBU (W)": 17.95,
+        "Calories": 119.0,
+        "ADF": -0.53,
+        "RDF": -0.45,
+        "OG": 8.22,
+        "AE": 8.26,
+        "RE": 8.25,
+        "HAZE": 2202.399461746216,
+        "SG": 1.03284,
+        "ABV": -0.02
+      },
+      {
+        "date": "2026-12-23",
+        "sample": "BGLL 015 BH19",
+        "stage": "WORT",
+        "tank": "BH19",
+        "sourceFile": "wort contract samples 2026.xlsx",
+        "sourceSheet": "BGLL",
+        "Wort pH": 5.42,
+        "SRM": 3.4898477157360412,
+        "IBU (W)": 17.2,
+        "Calories": 121.86,
+        "ADF": -0.5,
+        "RDF": -0.43,
+        "OG": 8.41,
+        "AE": 8.45,
+        "RE": 8.44,
+        "HAZE": 2072.44460105896,
+        "SG": 1.03361,
+        "ABV": -0.02
+      }
+    ],
     "fermLog": [],
     "yeastPitches": [
       {
@@ -2646,7 +2729,45 @@ const BATCHES = [
       }
     ],
     "packagingLog": [],
-    "basecampAlerts": [],
+    "basecampAlerts": [
+      {
+        "metric": "Wort pH",
+        "value": 5.47,
+        "low": 5.0,
+        "high": 5.4,
+        "date": "2026-12-23",
+        "stage": "WORT",
+        "sample": "BGLL 016 BH19",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10635075442",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": [
+          {
+            "value": 5.42,
+            "date": "2026-12-23",
+            "stage": "WORT",
+            "sample": "BGLL 015 BH19"
+          }
+        ]
+      },
+      {
+        "metric": "OG",
+        "value": 8.41,
+        "low": 8.0,
+        "high": 8.4,
+        "date": "2026-12-23",
+        "stage": "WORT",
+        "sample": "BGLL 015 BH19",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10635075454",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": []
+      }
+    ],
     "aeLatest": null,
     "abvLatest": null
   },
@@ -3031,7 +3152,7 @@ const BATCHES = [
         "detail": null,
         "project": "cellar",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217542/todos/10634055992",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -3519,10 +3640,31 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": null,
-    "lastSource": null,
-    "numReadings": 2,
-    "readings": [],
+    "lastReading": "2026-12-23",
+    "lastSource": "WORT",
+    "numReadings": 3,
+    "readings": [
+      {
+        "date": "2026-12-23",
+        "sample": "BGLL 017 BH22",
+        "stage": "WORT",
+        "tank": "BH22",
+        "sourceFile": "wort contract samples 2026.xlsx",
+        "sourceSheet": "BGLL",
+        "Wort pH": 5.49,
+        "SRM": 3.1091370558375635,
+        "IBU (W)": 17.299999999999997,
+        "Calories": 121.16,
+        "ADF": -0.43,
+        "RDF": -0.37,
+        "OG": 8.36,
+        "AE": 8.4,
+        "RE": 8.39,
+        "HAZE": 1440.1081008911133,
+        "SG": 1.0334,
+        "ABV": -0.02
+      }
+    ],
     "fermLog": [],
     "yeastPitches": [
       {
@@ -3563,7 +3705,23 @@ const BATCHES = [
       }
     ],
     "packagingLog": [],
-    "basecampAlerts": [],
+    "basecampAlerts": [
+      {
+        "metric": "Wort pH",
+        "value": 5.49,
+        "low": 5.0,
+        "high": 5.4,
+        "date": "2026-12-23",
+        "stage": "WORT",
+        "sample": "BGLL 017 BH22",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10635075432",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": []
+      }
+    ],
     "aeLatest": null,
     "abvLatest": null
   },
@@ -3587,10 +3745,32 @@ const BATCHES = [
     "tankRemainingBbl": 161.5,
     "tankBrewedBbl": 161.5,
     "tankConflicts": [],
-    "lastReading": "2026-12-17",
-    "lastSource": "WORT",
-    "numReadings": 17,
+    "lastReading": "2026-12-23",
+    "lastSource": "FERM",
+    "numReadings": 19,
     "readings": [
+      {
+        "date": "2026-12-23",
+        "sample": "BTT 008 BH25",
+        "stage": "FERM",
+        "tank": "BH25",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 5.05,
+        "Turbidity": 765.6138467788696,
+        "AE": 1.95
+      },
+      {
+        "date": "2026-12-20",
+        "sample": "BTT 8 BH25",
+        "stage": "GC",
+        "tank": "BH25",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.005,
+        "Pentanedione": 0.0357,
+        "Total VDK": 0.0407
+      },
       {
         "date": "2026-12-17",
         "sample": "BTT 008 BH25",
@@ -4590,10 +4770,32 @@ const BATCHES = [
     "tankRemainingBbl": 302.0,
     "tankBrewedBbl": 302.0,
     "tankConflicts": [],
-    "lastReading": "2026-12-15",
-    "lastSource": "WORT",
-    "numReadings": 11,
+    "lastReading": "2026-12-23",
+    "lastSource": "FERM",
+    "numReadings": 13,
     "readings": [
+      {
+        "date": "2026-12-23",
+        "sample": "AND 63-64 BH30",
+        "stage": "FERM",
+        "tank": "BH30",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 8.4,
+        "Turbidity": 481.5471897125244,
+        "AE": 3.41
+      },
+      {
+        "date": "2026-12-23",
+        "sample": "AND 63,64 BH30",
+        "stage": "GC",
+        "tank": "BH30",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
+      },
       {
         "date": "2026-12-15",
         "sample": "AND 063 BH30",
@@ -4756,6 +4958,28 @@ const BATCHES = [
     "packagingLog": [],
     "basecampAlerts": [
       {
+        "metric": "ABV",
+        "value": 8.4,
+        "low": 7.7,
+        "high": 8.3,
+        "date": "2026-12-23",
+        "stage": "FERM",
+        "sample": "AND 63-64 BH30",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10635075474",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": [
+          {
+            "value": 8.4,
+            "date": "2026-12-23",
+            "stage": "FERM",
+            "sample": "AND 63-64 BH30"
+          }
+        ]
+      },
+      {
         "metric": "OG",
         "value": 18.27,
         "low": 17.8,
@@ -4779,7 +5003,11 @@ const BATCHES = [
       }
     ],
     "aeLatest": null,
-    "abvLatest": null
+    "abvLatest": {
+      "v": 8.4,
+      "stage": "FERM",
+      "date": "2026-12-23"
+    }
   },
   {
     "id": "AND 065, 066",
@@ -4802,10 +5030,32 @@ const BATCHES = [
     "tankRemainingBbl": 304.5,
     "tankBrewedBbl": 304.5,
     "tankConflicts": [],
-    "lastReading": "2026-12-18",
-    "lastSource": "WORT",
-    "numReadings": 7,
+    "lastReading": "2026-12-23",
+    "lastSource": "FERM",
+    "numReadings": 9,
     "readings": [
+      {
+        "date": "2026-12-23",
+        "sample": "AND 65-66 BH32",
+        "stage": "FERM",
+        "tank": "BH32",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 8.06,
+        "Turbidity": 467.79046869277954,
+        "AE": 3.72
+      },
+      {
+        "date": "2026-12-23",
+        "sample": "AND 65,66 BH32",
+        "stage": "GC",
+        "tank": "BH32",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0386,
+        "Total VDK": 0.0386
+      },
       {
         "date": "2026-12-18",
         "sample": "AND 065 BH32",
@@ -4977,7 +5227,11 @@ const BATCHES = [
       }
     ],
     "aeLatest": null,
-    "abvLatest": null
+    "abvLatest": {
+      "v": 8.06,
+      "stage": "FERM",
+      "date": "2026-12-23"
+    }
   },
   {
     "id": "AND 067, 068",
@@ -6064,10 +6318,21 @@ const BATCHES = [
     "tankRemainingBbl": 423.5,
     "tankBrewedBbl": 423.5,
     "tankConflicts": [],
-    "lastReading": "2026-12-20",
+    "lastReading": "2026-12-23",
     "lastSource": "FERM",
-    "numReadings": 13,
+    "numReadings": 14,
     "readings": [
+      {
+        "date": "2026-12-23",
+        "sample": "GLD 81-82 BH39",
+        "stage": "FERM",
+        "tank": "BH39",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 4.57,
+        "Turbidity": 531.5886998176575,
+        "AE": 1.57
+      },
       {
         "date": "2026-12-20",
         "sample": "GLD 81-82 BH39",
@@ -6267,6 +6532,28 @@ const BATCHES = [
     "packagingLog": [],
     "basecampAlerts": [
       {
+        "metric": "ABV",
+        "value": 4.57,
+        "low": 3.9,
+        "high": 4.5,
+        "date": "2026-12-23",
+        "stage": "FERM",
+        "sample": "GLD 81-82 BH39",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10635075464",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": [
+          {
+            "value": 4.57,
+            "date": "2026-12-23",
+            "stage": "FERM",
+            "sample": "GLD 81-82 BH39"
+          }
+        ]
+      },
+      {
         "metric": "Wort pH",
         "value": 5.37,
         "low": 4.9,
@@ -6354,9 +6641,9 @@ const BATCHES = [
       "date": "2026-12-20"
     },
     "abvLatest": {
-      "v": 4.48,
+      "v": 4.57,
       "stage": "FERM",
-      "date": "2026-12-20"
+      "date": "2026-12-23"
     }
   },
   {
@@ -6420,7 +6707,7 @@ const BATCHES = [
         "detail": null,
         "project": "brewhouse",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10627274748",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -9604,67 +9891,6 @@ const BATCHES = [
     }
   },
   {
-    "id": "JOC 018",
-    "product": "JOC",
-    "section": "brewhouse",
-    "brewNums": [
-      18
-    ],
-    "brewDate": "2025-11-12",
-    "brewDateSource": "basecamp",
-    "brewer": "Laren Ball",
-    "brewVolumeBbl": null,
-    "vicinityStage": null,
-    "age": 406,
-    "stage": "Fermenting",
-    "tank": "",
-    "labTank": "",
-    "tankSource": "lab",
-    "tankRemainingBbl": null,
-    "tankBrewedBbl": null,
-    "tankConflicts": [],
-    "lastReading": "2026-12-18",
-    "lastSource": "FERM",
-    "numReadings": 1,
-    "readings": [
-      {
-        "date": "2026-12-18",
-        "sample": "JOC 018 BH9",
-        "stage": "FERM",
-        "tank": "BH9",
-        "sourceFile": "bh samples 2026.xlsx",
-        "sourceSheet": "JJ",
-        "ABV": 5.83,
-        "Turbidity": 512.6497864723206,
-        "AE": 3.48
-      }
-    ],
-    "fermLog": [],
-    "yeastPitches": [],
-    "transferLog": [
-      {
-        "date": "2025-11-12",
-        "action": "BREW",
-        "from": "",
-        "to": "BH7",
-        "volume": null,
-        "detail": null,
-        "project": "brewhouse",
-        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/9269704106",
-        "completed": true,
-        "remainingBbl": null
-      }
-    ],
-    "packagingLog": [],
-    "basecampAlerts": [],
-    "aeLatest": null,
-    "abvLatest": {
-      "v": 5.83,
-      "stage": "FERM",
-      "date": "2026-12-18"
-    }
-  },
-  {
     "id": "TBD 008",
     "product": "TBD",
     "section": "brewhouse",
@@ -11787,7 +12013,7 @@ const BATCHES = [
         "detail": null,
         "project": "brewhouse",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/10627274748",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -13174,8 +13400,7 @@ const FERMENTERS = [
         "tank": "BH09",
         "product": "JOC",
         "brewNums": [
-          15,
-          18
+          15
         ],
         "firstEvidence": "2026-12-15",
         "lastEvidence": "2026-12-21",
@@ -13193,8 +13418,8 @@ const FERMENTERS = [
           "gravity": 3.8,
           "ph": 4.02
         },
-        "abvLastReading": "2026-12-20",
-        "abvLastValue": 5.94,
+        "abvLastReading": "2026-12-23",
+        "abvLastValue": 6.2,
         "vdkLastReading": "2026-12-20",
         "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
@@ -14694,10 +14919,10 @@ const FERMENTERS = [
           "gravity": 3.0,
           "ph": 4.05
         },
-        "abvLastReading": "2026-12-20",
-        "abvLastValue": 5.04,
+        "abvLastReading": "2026-12-23",
+        "abvLastValue": 5.05,
         "vdkLastReading": "2026-12-20",
-        "vdkLastValue": 0.0407,
+        "vdkLastValue": 0.1062,
         "vicinityDepartedAt": null,
         "vacated": true,
         "readingAgeDays": 3,
@@ -15165,10 +15390,10 @@ const FERMENTERS = [
           "gravity": 4.7,
           "ph": 4.53
         },
-        "abvLastReading": null,
-        "abvLastValue": null,
-        "vdkLastReading": null,
-        "vdkLastValue": null,
+        "abvLastReading": "2026-12-23",
+        "abvLastValue": 8.4,
+        "vdkLastReading": "2026-12-23",
+        "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": 3,
@@ -15375,10 +15600,10 @@ const FERMENTERS = [
           "gravity": 9.8,
           "ph": 4.41
         },
-        "abvLastReading": null,
-        "abvLastValue": null,
-        "vdkLastReading": null,
-        "vdkLastValue": null,
+        "abvLastReading": "2026-12-23",
+        "abvLastValue": 8.06,
+        "vdkLastReading": "2026-12-23",
+        "vdkLastValue": 0.0386,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": 2,
@@ -15560,6 +15785,30 @@ const FERMENTERS = [
     "resolvedOccupancy": [
       {
         "tank": "BH34",
+        "product": "AND",
+        "brewNums": [
+          67,
+          68
+        ],
+        "firstEvidence": "2026-12-21",
+        "lastEvidence": "2026-12-21",
+        "brewDate": null,
+        "vicinityResidentAsOf": "2026-12-21",
+        "cellarLastReading": null,
+        "cellarLastReadingValues": null,
+        "cellarPrevReading": null,
+        "cellarPrevReadingValues": null,
+        "abvLastReading": null,
+        "abvLastValue": null,
+        "vdkLastReading": null,
+        "vdkLastValue": null,
+        "vicinityDepartedAt": "2026-02-04",
+        "vacated": true,
+        "readingAgeDays": null,
+        "batchAgeDays": 2
+      },
+      {
+        "tank": "BH34",
         "product": "MGB",
         "brewNums": [
           3,
@@ -15622,38 +15871,6 @@ const FERMENTERS = [
         "vacated": true,
         "readingAgeDays": 98,
         "batchAgeDays": 166
-      },
-      {
-        "tank": "BH34",
-        "product": "GRBB",
-        "brewNums": [
-          21,
-          22
-        ],
-        "firstEvidence": "2026-06-03",
-        "lastEvidence": "2026-06-25",
-        "brewDate": "2026-06-03",
-        "vicinityResidentAsOf": null,
-        "cellarLastReading": "2026-06-25",
-        "cellarLastReadingValues": {
-          "temp": 33.0,
-          "gravity": 2.1,
-          "ph": 4.05
-        },
-        "cellarPrevReading": "2026-06-18",
-        "cellarPrevReadingValues": {
-          "temp": 37.0,
-          "gravity": 1.4,
-          "ph": 4.05
-        },
-        "abvLastReading": "2026-06-08",
-        "abvLastValue": 4.66,
-        "vdkLastReading": "2026-06-08",
-        "vdkLastValue": 0.0,
-        "vicinityDepartedAt": "2026-06-25",
-        "vacated": true,
-        "readingAgeDays": 181,
-        "batchAgeDays": 203
       }
     ]
   },
@@ -15922,8 +16139,8 @@ const FERMENTERS = [
           "gravity": 8.3,
           "ph": 4.58
         },
-        "abvLastReading": "2026-12-20",
-        "abvLastValue": 4.48,
+        "abvLastReading": "2026-12-23",
+        "abvLastValue": 4.57,
         "vdkLastReading": "2026-12-20",
         "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
@@ -17867,7 +18084,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-23",
-  "lastSync": "Dec 23, 2026 \u00b7 12:15 PM"
+  "lastSync": "Dec 23, 2026 \u00b7 4:15 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
