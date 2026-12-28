@@ -8644,6 +8644,8 @@ const BATCHES = [
         "SRM": 6.167512690355331,
         "IBU": 22.25,
         "pH": 4.48,
+        "DO": 60.0,
+        "CO2 Vols": 2.64,
         "Calories": 238.15,
         "ADF": 82.14,
         "RDF": 68.52,
@@ -8664,6 +8666,8 @@ const BATCHES = [
         "SRM": 6.408629441624366,
         "IBU": 21.5,
         "pH": 4.45,
+        "DO": 60.0,
+        "CO2 Vols": 2.6,
         "Calories": 237.7,
         "ADF": 82.16,
         "RDF": 68.53,
@@ -8968,7 +8972,44 @@ const BATCHES = [
         "remainingBbl": null
       }
     ],
-    "packagingLog": [],
+    "packagingLog": [
+      {
+        "date": "2026-12-28",
+        "action": "PACKAGE",
+        "from": "BT26,BT31",
+        "to": "",
+        "volume": null,
+        "detail": "1,300 CASES",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10632448932",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-28",
+        "action": "PACKAGE",
+        "from": "BT31,BT25",
+        "to": "",
+        "volume": null,
+        "detail": "1400 12-PACKS; 16,800 19.2oz CANS",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10632449402",
+        "completed": false,
+        "remainingBbl": null
+      },
+      {
+        "date": "2026-12-28",
+        "action": "PACKAGE",
+        "from": "BT25,BT24",
+        "to": "",
+        "volume": null,
+        "detail": "1,500 CASES",
+        "project": "packaging",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10632449557",
+        "completed": false,
+        "remainingBbl": null
+      }
+    ],
     "basecampAlerts": [
       {
         "metric": "ABV",
@@ -18133,7 +18174,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-28",
-  "lastSync": "Dec 28, 2026 \u00b7 4:03 AM"
+  "lastSync": "Dec 28, 2026 \u00b7 8:15 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
