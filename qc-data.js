@@ -2336,7 +2336,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": null,
     "lastSource": null,
-    "numReadings": 1,
+    "numReadings": 2,
     "readings": [],
     "fermLog": [],
     "yeastPitches": [
@@ -2350,6 +2350,17 @@ const BATCHES = [
         "yeastSource": "BH54",
         "yeastBrewNum": "GLD80",
         "countType": "Yeast"
+      },
+      {
+        "date": "2026-12-29",
+        "tank": "BH12",
+        "cellCount": 54417458.333333336,
+        "viability": null,
+        "pitchRate": null,
+        "yeastGen": "L-3",
+        "yeastSource": "BH54",
+        "yeastBrewNum": "GLD80",
+        "countType": "FV"
       }
     ],
     "transferLog": [],
@@ -4236,7 +4247,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": null,
     "lastSource": null,
-    "numReadings": 1,
+    "numReadings": 2,
     "readings": [],
     "fermLog": [],
     "yeastPitches": [
@@ -4250,6 +4261,17 @@ const BATCHES = [
         "yeastSource": "BH54",
         "yeastBrewNum": "GLD80",
         "countType": "Yeast"
+      },
+      {
+        "date": "2026-12-29",
+        "tank": "BH27",
+        "cellCount": 55890915.666666664,
+        "viability": null,
+        "pitchRate": null,
+        "yeastGen": "L-3",
+        "yeastSource": "BH54",
+        "yeastBrewNum": "GLD80",
+        "countType": "FV"
       }
     ],
     "transferLog": [
@@ -6474,10 +6496,49 @@ const BATCHES = [
     "tankRemainingBbl": null,
     "tankBrewedBbl": null,
     "tankConflicts": [],
-    "lastReading": "2026-12-28",
-    "lastSource": "FERM",
-    "numReadings": 4,
+    "lastReading": "2026-12-29",
+    "lastSource": "WORT",
+    "numReadings": 6,
     "readings": [
+      {
+        "date": "2026-12-29",
+        "sample": "AMB 77 BH42",
+        "stage": "WORT",
+        "tank": "BH42",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "A",
+        "Wort pH": 5.09,
+        "SRM": 15.81218274111675,
+        "IBU (W)": 16.75,
+        "Calories": 157.2,
+        "ADF": -0.52,
+        "RDF": -0.45,
+        "OG": 10.72,
+        "AE": 10.77,
+        "RE": 10.76,
+        "HAZE": 2427.3450050354004,
+        "SG": 1.04319,
+        "ABV": -0.03
+      },
+      {
+        "date": "2026-12-29",
+        "sample": "AMB 78 BH42",
+        "stage": "WORT",
+        "tank": "BH42",
+        "sourceFile": "wort abita samples 2026.xlsx",
+        "sourceSheet": "A",
+        "Wort pH": 5.13,
+        "SRM": 14.923857868020304,
+        "IBU (W)": 15.950000000000001,
+        "Calories": 158.43,
+        "ADF": -0.29,
+        "RDF": -0.26,
+        "OG": 10.8,
+        "AE": 10.83,
+        "RE": 10.83,
+        "SG": 1.04344,
+        "ABV": -0.02
+      },
       {
         "date": "2026-12-28",
         "sample": "AMB 77-78 BH42",
@@ -6553,7 +6614,30 @@ const BATCHES = [
       }
     ],
     "packagingLog": [],
-    "basecampAlerts": [],
+    "basecampAlerts": [
+      {
+        "metric": "OG",
+        "value": 10.72,
+        "low": 10.3,
+        "high": 10.7,
+        "date": "2026-12-29",
+        "stage": "WORT",
+        "sample": "AMB 77 BH42",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/47764115/todos/10643494902",
+        "acknowledged": false,
+        "ackBy": null,
+        "ackAt": null,
+        "ackNote": null,
+        "also": [
+          {
+            "value": 10.8,
+            "date": "2026-12-29",
+            "stage": "WORT",
+            "sample": "AMB 78 BH42"
+          }
+        ]
+      }
+    ],
     "aeLatest": null,
     "abvLatest": {
       "v": 4.55,
@@ -7933,7 +8017,7 @@ const BATCHES = [
         "detail": "3,241 CASES",
         "project": "packaging",
         "basecampUrl": "https://app.basecamp.com/3359742/buckets/43304307/todos/10632449821",
-        "completed": false,
+        "completed": true,
         "remainingBbl": null
       }
     ],
@@ -17374,7 +17458,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-29",
-  "lastSync": "Dec 29, 2026 \u00b7 4:14 AM"
+  "lastSync": "Dec 29, 2026 \u00b7 8:14 AM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
