@@ -6476,6 +6476,64 @@ const BATCHES = [
     }
   },
   {
+    "id": "AMB 079, 080",
+    "product": "AMB",
+    "section": "brewhouse",
+    "brewNums": [
+      79,
+      80
+    ],
+    "brewDate": "2025-11-26",
+    "brewDateSource": "basecamp",
+    "brewer": "TJ Boyle",
+    "brewVolumeBbl": null,
+    "vicinityStage": null,
+    "age": 398,
+    "stage": "Fermenting",
+    "tank": "BH41",
+    "labTank": "BH41",
+    "tankSource": "lab",
+    "tankRemainingBbl": null,
+    "tankBrewedBbl": null,
+    "tankConflicts": [],
+    "lastReading": null,
+    "lastSource": null,
+    "numReadings": 1,
+    "readings": [],
+    "fermLog": [],
+    "yeastPitches": [
+      {
+        "date": "2026-12-29",
+        "tank": "BH41",
+        "cellCount": 2780000000.0,
+        "viability": 0.8165,
+        "pitchRate": 86.04034101398759,
+        "yeastGen": "L-4",
+        "yeastSource": "BH39",
+        "yeastBrewNum": "GLD82",
+        "countType": "yeast"
+      }
+    ],
+    "transferLog": [
+      {
+        "date": "2025-11-25",
+        "action": "BREW",
+        "from": "",
+        "to": "BH57",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/9320481415",
+        "completed": true,
+        "remainingBbl": null
+      }
+    ],
+    "packagingLog": [],
+    "basecampAlerts": [],
+    "aeLatest": null,
+    "abvLatest": null
+  },
+  {
     "id": "AMB 077, 078",
     "product": "AMB",
     "section": "brewhouse",
@@ -15768,7 +15826,9 @@ const FERMENTERS = [
   {
     "tank": "BH41",
     "status": "active",
-    "occupantIds": [],
+    "occupantIds": [
+      "AMB 079, 080"
+    ],
     "vicinityOccupants": [],
     "resolvedOccupancy": [
       {
@@ -17512,7 +17572,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-29",
-  "lastSync": "Dec 29, 2026 \u00b7 4:14 PM"
+  "lastSync": "Dec 29, 2026 \u00b7 8:14 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
