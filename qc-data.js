@@ -2434,6 +2434,90 @@ const BATCHES = [
     "abvLatest": null
   },
   {
+    "id": "TBD 008",
+    "product": "TBD",
+    "section": "brewhouse",
+    "brewNums": [
+      8
+    ],
+    "brewDate": "2025-11-20",
+    "brewDateSource": "basecamp",
+    "brewer": "Laren Ball",
+    "brewVolumeBbl": null,
+    "vicinityStage": null,
+    "age": 406,
+    "stage": "Fermenting",
+    "tank": "BH15",
+    "labTank": "BH15",
+    "tankSource": "lab",
+    "tankRemainingBbl": null,
+    "tankBrewedBbl": null,
+    "tankConflicts": [],
+    "lastReading": "2026-11-25",
+    "lastSource": "FERM",
+    "numReadings": 3,
+    "readings": [
+      {
+        "date": "2026-11-25",
+        "sample": "TBD 008 BH22",
+        "stage": "FERM",
+        "tank": "BH22",
+        "sourceFile": "bh samples 2026.xlsx",
+        "sourceSheet": "Abita Brews",
+        "ABV": 5.51,
+        "Turbidity": 990.2244501113892,
+        "AE": 2.69
+      },
+      {
+        "date": "2026-11-25",
+        "sample": "TBD 8 BH22",
+        "stage": "GC",
+        "tank": "BH22",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "NOV",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
+      }
+    ],
+    "fermLog": [],
+    "yeastPitches": [
+      {
+        "date": "2026-12-31",
+        "tank": "BH15",
+        "cellCount": 1750000000.0,
+        "viability": 0.8971,
+        "pitchRate": 38.50510079184038,
+        "yeastGen": "K-9",
+        "yeastSource": "BH25",
+        "yeastBrewNum": "BTT 008",
+        "countType": "Yeast"
+      }
+    ],
+    "transferLog": [
+      {
+        "date": "2025-11-20",
+        "action": "BREW",
+        "from": "",
+        "to": "BH3",
+        "volume": null,
+        "detail": null,
+        "project": "brewhouse",
+        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/9286685448",
+        "completed": true,
+        "remainingBbl": null
+      }
+    ],
+    "packagingLog": [],
+    "basecampAlerts": [],
+    "aeLatest": null,
+    "abvLatest": {
+      "v": 5.51,
+      "stage": "FERM",
+      "date": "2026-11-25"
+    }
+  },
+  {
     "id": "BGAL 011",
     "product": "BGAL",
     "section": "brewhouse",
@@ -8173,78 +8257,6 @@ const BATCHES = [
     }
   },
   {
-    "id": "TBD 008",
-    "product": "TBD",
-    "section": "brewhouse",
-    "brewNums": [
-      8
-    ],
-    "brewDate": "2025-11-20",
-    "brewDateSource": "basecamp",
-    "brewer": "Laren Ball",
-    "brewVolumeBbl": null,
-    "vicinityStage": null,
-    "age": 406,
-    "stage": "Fermenting",
-    "tank": "",
-    "labTank": "",
-    "tankSource": "lab",
-    "tankRemainingBbl": null,
-    "tankBrewedBbl": null,
-    "tankConflicts": [],
-    "lastReading": "2026-11-25",
-    "lastSource": "FERM",
-    "numReadings": 2,
-    "readings": [
-      {
-        "date": "2026-11-25",
-        "sample": "TBD 008 BH22",
-        "stage": "FERM",
-        "tank": "BH22",
-        "sourceFile": "bh samples 2026.xlsx",
-        "sourceSheet": "Abita Brews",
-        "ABV": 5.51,
-        "Turbidity": 990.2244501113892,
-        "AE": 2.69
-      },
-      {
-        "date": "2026-11-25",
-        "sample": "TBD 8 BH22",
-        "stage": "GC",
-        "tank": "BH22",
-        "sourceFile": "gc 2026.xlsx",
-        "sourceSheet": "NOV",
-        "Diacetyl": 0.0,
-        "Pentanedione": 0.0,
-        "Total VDK": 0.0
-      }
-    ],
-    "fermLog": [],
-    "yeastPitches": [],
-    "transferLog": [
-      {
-        "date": "2025-11-20",
-        "action": "BREW",
-        "from": "",
-        "to": "BH3",
-        "volume": null,
-        "detail": null,
-        "project": "brewhouse",
-        "basecampUrl": "https://app.basecamp.com/3359742/buckets/41217528/todos/9286685448",
-        "completed": true,
-        "remainingBbl": null
-      }
-    ],
-    "packagingLog": [],
-    "basecampAlerts": [],
-    "aeLatest": null,
-    "abvLatest": {
-      "v": 5.51,
-      "stage": "FERM",
-      "date": "2026-11-25"
-    }
-  },
-  {
     "id": "STG 018",
     "product": "STG",
     "section": "brite",
@@ -10428,7 +10440,7 @@ const BATCHES = [
         "detail": null,
         "project": "vicinity",
         "completed": true,
-        "remainingBbl": 474.0
+        "remainingBbl": 234.0
       },
       {
         "date": "2026-12-30",
@@ -10442,7 +10454,7 @@ const BATCHES = [
         "detail": null,
         "project": "vicinity",
         "completed": true,
-        "remainingBbl": 436.0
+        "remainingBbl": 196.0
       },
       {
         "date": "2026-12-30",
@@ -10456,7 +10468,7 @@ const BATCHES = [
         "detail": null,
         "project": "vicinity",
         "completed": true,
-        "remainingBbl": 240.0
+        "remainingBbl": 0.0
       }
     ],
     "packagingLog": [
@@ -10473,7 +10485,7 @@ const BATCHES = [
         "remainingBbl": null
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-29",
         "action": "PACKAGE",
         "from": "BT32",
         "to": "",
@@ -10484,7 +10496,7 @@ const BATCHES = [
         "detail": "Amber - 4/6/12 Bottles: 3231/3241 CASE",
         "project": "vicinity",
         "completed": true,
-        "remainingBbl": 0.0
+        "remainingBbl": 334.0
       }
     ],
     "basecampAlerts": [],
@@ -13329,7 +13341,9 @@ const FERMENTERS = [
   {
     "tank": "BH15",
     "status": "inactive",
-    "occupantIds": [],
+    "occupantIds": [
+      "TBD 008"
+    ],
     "vicinityOccupants": [],
     "resolvedOccupancy": [
       {
@@ -17411,7 +17425,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-31",
-  "lastSync": "Dec 31, 2026 \u00b7 12:14 PM"
+  "lastSync": "Dec 31, 2026 \u00b7 4:14 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
