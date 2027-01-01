@@ -2455,7 +2455,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-11-25",
     "lastSource": "FERM",
-    "numReadings": 3,
+    "numReadings": 4,
     "readings": [
       {
         "date": "2026-11-25",
@@ -2492,6 +2492,17 @@ const BATCHES = [
         "yeastSource": "BH25",
         "yeastBrewNum": "BTT 008",
         "countType": "Yeast"
+      },
+      {
+        "date": "2026-12-31",
+        "tank": "BH15",
+        "cellCount": 17078710.0,
+        "viability": null,
+        "pitchRate": null,
+        "yeastGen": "K-9",
+        "yeastSource": "BH25",
+        "yeastBrewNum": "BTT 008",
+        "countType": "FV"
       }
     ],
     "transferLog": [
@@ -6736,7 +6747,7 @@ const BATCHES = [
     "tankConflicts": [],
     "lastReading": "2026-12-31",
     "lastSource": "WORT",
-    "numReadings": 3,
+    "numReadings": 4,
     "readings": [
       {
         "date": "2026-12-31",
@@ -6777,6 +6788,17 @@ const BATCHES = [
         "HAZE": 1806.1145610809326,
         "SG": 1.04029,
         "ABV": -0.03
+      },
+      {
+        "date": "2026-12-31",
+        "sample": "GLD 85,86 BH40",
+        "stage": "GC",
+        "tank": "BH40",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
       }
     ],
     "fermLog": [],
@@ -7401,10 +7423,21 @@ const BATCHES = [
     "tankRemainingBbl": 592.5,
     "tankBrewedBbl": 592.5,
     "tankConflicts": [],
-    "lastReading": "2026-12-21",
-    "lastSource": "WORT",
-    "numReadings": 5,
+    "lastReading": "2026-12-31",
+    "lastSource": "GC",
+    "numReadings": 6,
     "readings": [
+      {
+        "date": "2026-12-31",
+        "sample": "AMB 74,75,76 BH51",
+        "stage": "GC",
+        "tank": "BH51",
+        "sourceFile": "gc 2026.xlsx",
+        "sourceSheet": "DEC",
+        "Diacetyl": 0.0,
+        "Pentanedione": 0.0,
+        "Total VDK": 0.0
+      },
       {
         "date": "2026-12-21",
         "sample": "AMB 074 BH51",
@@ -15627,8 +15660,8 @@ const FERMENTERS = [
         "cellarPrevReadingValues": null,
         "abvLastReading": null,
         "abvLastValue": null,
-        "vdkLastReading": null,
-        "vdkLastValue": null,
+        "vdkLastReading": "2026-12-31",
+        "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -16763,8 +16796,8 @@ const FERMENTERS = [
         "cellarPrevReadingValues": null,
         "abvLastReading": null,
         "abvLastValue": null,
-        "vdkLastReading": null,
-        "vdkLastValue": null,
+        "vdkLastReading": "2026-12-31",
+        "vdkLastValue": 0.0,
         "vicinityDepartedAt": null,
         "vacated": false,
         "readingAgeDays": null,
@@ -17425,7 +17458,7 @@ const PIPELINE_META = {
     "TBD"
   ],
   "lastRun": "2026-12-31",
-  "lastSync": "Dec 31, 2026 \u00b7 4:14 PM"
+  "lastSync": "Dec 31, 2026 \u00b7 8:14 PM"
 };
 
 Object.assign(window, { SPECS, BATCHES, FERMENTERS, PIPELINE_META, checkSpec, computeOOS });
